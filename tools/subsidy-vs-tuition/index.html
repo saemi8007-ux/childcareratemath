@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Subsidy vs Private Tuition Break-Even Calculator | ChildcareRateMath</title>
+<meta name="description" content="Compare what CCDF subsidy payments and private tuition each bring into one classroom, and find the subsidy mix where the room breaks even.">
+<link rel="canonical" href="https://saemi8007-ux.github.io/childcareratemath/tools/subsidy-vs-tuition/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="google-site-verification" content="rcsc1Dm1hxIxEUH7KFApUZJISnd6S4Vw_Q6hxs1cPDo">
+<meta name="theme-color" content="#fbfaf5">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ChildcareRateMath">
+<meta property="og:title" content="Subsidy vs Private Tuition Break-Even Calculator | ChildcareRateMath">
+<meta property="og:description" content="Compare what CCDF subsidy payments and private tuition each bring into one classroom, and find the subsidy mix where the room breaks even.">
+<meta property="og:url" content="https://saemi8007-ux.github.io/childcareratemath/tools/subsidy-vs-tuition/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Subsidy vs Private Tuition Break-Even Calculator | ChildcareRateMath">
+<meta name="twitter:description" content="Compare what CCDF subsidy payments and private tuition each bring into one classroom, and find the subsidy mix where the room breaks even.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22%23155c5b%22/%3E%3Crect%20x%3D%227%22%20y%3D%2216%22%20width%3D%225%22%20height%3D%229%22%20rx%3D%221.5%22%20fill%3D%22%23fdf3d9%22/%3E%3Crect%20x%3D%2213.5%22%20y%3D%2211%22%20width%3D%225%22%20height%3D%2214%22%20rx%3D%221.5%22%20fill%3D%22%23fdf3d9%22/%3E%3Crect%20x%3D%2220%22%20y%3D%227%22%20width%3D%225%22%20height%3D%2218%22%20rx%3D%221.5%22%20fill%3D%22%23fdf3d9%22/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../assets/css/styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "ChildcareRateMath", "url": "https://saemi8007-ux.github.io/childcareratemath/"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Subsidy vs Private Tuition Break-Even Calculator", "url": "https://saemi8007-ux.github.io/childcareratemath/tools/subsidy-vs-tuition/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Compare what CCDF subsidy payments and private tuition each bring into one classroom, and find the subsidy mix where the room breaks even.", "isAccessibleForFree": true}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does the calculator include the parent copay?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, as a weekly amount added to the state payment. In most states the copay is collected by the provider and kept, so it is revenue; in a few the state deducts it from the payment instead. If your state deducts it, leave the copay at zero so you do not count it twice."}}, {"@type": "Question", "name": "Why does attendance matter if I am paid per child?", "acceptedAnswer": {"@type": "Answer", "text": "Because staff are hired for the children who are there. A room licensed for 8 with 85% attendance usually runs 6 to 7 children, but still needs the teachers the ratio demands for that number. Attendance also drives food and supply costs."}}, {"@type": "Question", "name": "What counts as overhead?", "acceptedAnswer": {"@type": "Answer", "text": "Everything that is not teaching payroll or per-child consumables: the room's share of rent or mortgage, utilities, insurance, licensing fees, software, admin time and marketing. A common starting point is 12% to 18% of revenue for a single site."}}, {"@type": "Question", "name": "Is a negative result always a bad contract?", "acceptedAnswer": {"@type": "Answer", "text": "Not automatically. Subsidy places smooth enrolment, fill rooms in January and often come with quality add-ons. The point of the number is to know what the contract costs you, so you can price the private places to carry it — or negotiate."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://saemi8007-ux.github.io/childcareratemath/"}, {"@type": "ListItem", "position": 2, "name": "Calculators", "item": "https://saemi8007-ux.github.io/childcareratemath/tools/"}, {"@type": "ListItem", "position": 3, "name": "Subsidy vs private tuition"}]}</script>
+</head>
+<body class="">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="../../">
+      <span class="brand__mark"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect x="6" y="17" width="5" height="9" rx="1.5" fill="currentColor"/><rect x="13.5" y="12" width="5" height="14" rx="1.5" fill="currentColor"/><rect x="21" y="7" width="5" height="19" rx="1.5" fill="currentColor"/></svg></span>
+      <span>ChildcareRateMath<small>subsidy · ratio · tuition math</small></span>
+    </a>
+    <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" data-nav aria-label="Main">
+      <a href="../../tools/" aria-current="page">Calculators</a><a href="../../states/">States</a><a href="../../guides/">Guides</a><a href="../../methodology/">Method</a><a href="../../about/">About</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap"><nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="../../">Home</a></li><li><a href="../../tools/">Calculators</a></li><li aria-current="page">Subsidy vs private tuition</li></ol></nav></div>
+<noscript><div class="wrap"><div class="callout callout--accent"><h3>JavaScript is off in this browser</h3><p>The four calculators need JavaScript to run. The state rate pages, guides and methodology work without it, and every figure in the calculators has a worked example on those pages.</p></div></div></noscript>
+<div class="wrap">
+
+    <div class="page-head">
+      <p class="hero__eyebrow">Calculator</p>
+      <h1>Subsidy vs private tuition break-even</h1>
+      <p class="page-head__lede">What a classroom actually banks when part of it is paid by CCDF and part by private tuition — and how much of the room can be on subsidy before the margin disappears.</p>
+      <p class="updated">Data updated 2026-11-27</p>
+    </div>
+    <div class="calc-layout">
+      
+      <div class="panel">
+        <div class="panel__head"><h2>Your classroom</h2><p>Pick a state, then overwrite any number with your own contract rates.</p></div>
+        
+      <form class="calc" data-calculator="subsidy">
+        <div class="calc__group">
+          <span class="calc__legend">The room</span>
+          
+      <div class="field">
+        <label class="field__label" for="state-select">State<span>Loads the state's CCDF rate, market price and ratio</span></label>
+        <div class="input-wrap">
+          <select id="state-select" data-role="state" data-field="state" data-default-state="US"><option value="US" selected>U.S. median (all states)</option><option value="AL">Alabama</option><option value="AK">Alaska</option><option value="AZ">Arizona</option><option value="AR">Arkansas</option><option value="CA">California</option><option value="CO">Colorado</option><option value="CT">Connecticut</option><option value="DE">Delaware</option><option value="DC">District of Columbia</option><option value="FL">Florida</option><option value="GA">Georgia</option><option value="HI">Hawaii</option><option value="ID">Idaho</option><option value="IL">Illinois</option><option value="IN">Indiana</option><option value="IA">Iowa</option><option value="KS">Kansas</option><option value="KY">Kentucky</option><option value="LA">Louisiana</option><option value="ME">Maine</option><option value="MD">Maryland</option><option value="MA">Massachusetts</option><option value="MI">Michigan</option><option value="MN">Minnesota</option><option value="MS">Mississippi</option><option value="MO">Missouri</option><option value="MT">Montana</option><option value="NE">Nebraska</option><option value="NV">Nevada</option><option value="NH">New Hampshire</option><option value="NJ">New Jersey</option><option value="NM">New Mexico</option><option value="NY">New York</option><option value="NC">North Carolina</option><option value="ND">North Dakota</option><option value="OH">Ohio</option><option value="OK">Oklahoma</option><option value="OR">Oregon</option><option value="PA">Pennsylvania</option><option value="RI">Rhode Island</option><option value="SC">South Carolina</option><option value="SD">South Dakota</option><option value="TN">Tennessee</option><option value="TX">Texas</option><option value="UT">Utah</option><option value="VT">Vermont</option><option value="VA">Virginia</option><option value="WA">Washington</option><option value="WV">West Virginia</option><option value="WI">Wisconsin</option><option value="WY">Wyoming</option></select>
+        </div>
+      </div>
+      <p class="state-note" data-role="state-note">Choose a state to load its CCDF base payment rate, the average market price of care and its staff-to-child ratios. Every field stays editable, so you can use your own contract rates.</p>
+          
+      <div class="field">
+        <label class="field__label" for="f-age">Age group<span>Sets the ratio and the CCDF rate band</span></label>
+        <div class="input-wrap">
+          <select id="f-age" data-field="age"><option value="infant" selected>Infant (0-12 months)</option><option value="toddler">Toddler (12-24 months)</option><option value="preschool">Preschool (3-year-olds)</option></select>
+        </div>
+      </div>
+          <div class="field-row">
+            
+      <div class="field">
+        <label class="field__label" for="f-capacity">Licensed capacity<span>Full-time slots</span></label>
+        <div class="input-wrap">
+          <input type="number" id="f-capacity" data-field="capacity" value="8"
+                 step="1" min="0" inputmode="decimal" >
+          <span class="unit">places</span>
+        </div>
+      </div>
+            
+      <div class="field">
+        <label class="field__label" for="f-attendance">Average attendance<span>Filled places</span></label>
+        <div class="input-wrap">
+          <input type="number" id="f-attendance" data-field="attendance" value="85"
+                 step="1" min="0" inputmode="decimal" >
+          <span class="unit">%</span>
+        </div>
+      </div>
+          </div>
+          <div class="field-row">
+            
+      <div class="field">
+        <label class="field__label" for="f-subsidyShare">Children on CCDF<span>Share of enrolled</span></label>
+        <div class="input-wrap">
+          <input type="number" id="f-subsidyShare" data-field="subsidyShare" value="50"
+                 step="1" min="0" inputmode="decimal" >
+          <span class="unit">%</span>
+        </div>
+      </div>
+            
+      <div class="field">
+        <label class="field__label" for="f-weeks">Billed weeks<span>Paid weeks a year</span></label>
+        <div class="input-wrap">
+          <input type="number" id="f-weeks" data-field="weeks" value="52"
+                 step="1" min="0" inputmode="decimal" >
+          <span class="unit">weeks</span>
+        </div>
+      </div>
+          </div>
+        </div>
+        <div class="calc__group">
+          <span class="calc__legend">What each child brings in</span>
+          <div class="field-row">
+            
+      <div class="field">
+        <label class="field__label" for="f-rate">CCDF weekly rate<span>State base rate</span></label>
+        <div class="input-wrap">
+          <input type="number" id="f-rate" data-field="rate" value="317.0"
+                 step="1" min="0" inputmode="decimal" >
+          <span class="unit">$</span>
+        </div>
+      </div>
+            
+      <div class="field">
+        <label class="field__label" for="f-copay">Parent copay<span>Per week, if any</span></label>
+        <div class="input-wrap">
+          <input type="number" id="f-copay" data-field="copay" value="0"
+                 step="1" min="0" inputmode="decimal" >
+          <span class="unit">$</span>
+        </div>
+      </div>
+          </div>
+          
+      <div class="field">
+        <label class="field__label" for="f-tuition">Private weekly tuition<span>What a private family pays</span></label>
+        <div class="input-wrap">
+          <input type="number" id="f-tuition" data-field="tuition" value="288.37"
+                 step="1" min="0" inputmode="decimal" >
+          <span class="unit">$</span>
+        </div>
+      </div>
+        </div>
+        <div class="calc__group">
+          <span class="calc__legend">What the room costs</span>
+          <div class="field-row">
+            
+      <div class="field">
+        <label class="field__label" for="f-ratio">Ratio (children per teacher)</label>
+        <div class="input-wrap">
+          <input type="number" id="f-ratio" data-field="ratio" value="4"
+                 step="1" min="0" inputmode="decimal" >
+          <span class="unit">children</span>
+        </div>
+      </div>
+            
+      <div class="field">
+        <label class="field__label" for="f-wage">Teacher wage</label>
+        <div class="input-wrap">
+          <input type="number" id="f-wage" data-field="wage" value="16.82"
+                 step="1" min="0" inputmode="decimal" >
+          <span class="unit">$/hour</span>
+        </div>
+      </div>
+          </div>
+          <div class="field-row">
+            
+      <div class="field">
+        <label class="field__label" for="f-burden">Payroll burden<span>Taxes, benefits</span></label>
+        <div class="input-wrap">
+          <input type="number" id="f-burden" data-field="burden" value="20"
+                 step="1" min="0" inputmode="decimal" >
+          <span class="unit">%</span>
+        </div>
+      </div>
+            
+      <div class="field">
+        <label class="field__label" for="f-hours">Paid hours per teacher<span>A shift, not hours open</span></label>
+        <div class="input-wrap">
+          <input type="number" id="f-hours" data-field="hours" value="8"
+                 step="1" min="0" inputmode="decimal" >
+          <span class="unit">hours/day</span>
+        </div>
+      </div>
+          </div>
+          
+      <div class="field">
+        <label class="field__label" for="f-days">Days a week</label>
+        <div class="input-wrap">
+          <input type="number" id="f-days" data-field="days" value="5"
+                 step="1" min="0" inputmode="decimal" >
+          <span class="unit">days</span>
+        </div>
+      </div>
+          <div class="field-row">
+            
+      <div class="field">
+        <label class="field__label" for="f-overhead">Monthly overhead<span>Rent, utilities, insurance</span></label>
+        <div class="input-wrap">
+          <input type="number" id="f-overhead" data-field="overhead" value="1200"
+                 step="1" min="0" inputmode="decimal" >
+          <span class="unit">$</span>
+        </div>
+      </div>
+            
+      <div class="field">
+        <label class="field__label" for="f-variable">Variable cost per child<span>Food, supplies</span></label>
+        <div class="input-wrap">
+          <input type="number" id="f-variable" data-field="variable" value="40"
+                 step="1" min="0" inputmode="decimal" >
+          <span class="unit">$/week</span>
+        </div>
+      </div>
+          </div>
+          
+      <div class="field">
+        <label class="field__label" for="f-support">Non-teaching staff<span>Director, floaters, admin as % of teaching payroll</span></label>
+        <div class="input-wrap">
+          <input type="number" id="f-support" data-field="support" value="15"
+                 step="1" min="0" inputmode="decimal" >
+          <span class="unit">%</span>
+        </div>
+      </div>
+        </div>
+        
+        <div class="calc__actions">
+          <button type="reset" class="btn btn--ghost btn--small">Reset</button>
+          <button type="button" class="btn btn--ghost btn--small" data-print>Print this page</button>
+        </div>
+      </form>
+      </div>
+      <div class="results" data-results="subsidy"></div>
+    </div>
+    <section class="section">
+      <div class="prose">
+        <h2>Why the subsidy share decides the answer</h2>
+        <p>A CCDF payment and a private tuition payment are both weekly revenue, but they are rarely the same size. In most states the base payment is set at a percentile of the market rate survey — 75% in many, less than 50% in a handful, above 100% in a few. The difference is not spread evenly: the same classroom, the same teachers and the same rent produce very different margins depending on which families fill the places.</p>
+        <p>The calculation here is deliberately narrow. It prices one classroom at a time, with staff stepped to the licensed ratio, and it asks one question: at this mix of subsidised and private children, does the room cover its payroll, overhead and per-child costs?</p>
+        <div class="formula"><span>Net = enrolment × weeks × (share × (CCDF rate + copay) + (1 − share) × tuition) − staff − overhead − variable cost</span></div>
+        <p>Staff are stepped, not smooth. A room of 8 infants at 1:4 needs two teachers whether it holds 5 children or 8, so the cost per child falls sharply as the last place fills. That is why the break-even subsidy share is a better planning number than a single margin: it tells you how much of the room can be subsidy-funded before you are working for nothing.</p>
+        <h2>Reading the result</h2>
+        <ul class="checklist">
+          <li><strong>Break-even subsidy mix</strong> — the share of enrolled children on CCDF at which the room exactly covers its costs. If it is above 100%, no mix works at this rate and wage; if it is below zero, private tuition alone carries the room.</li>
+          <li><strong>Break-even CCDF rate</strong> — the weekly payment you would need at your current mix. Compare it with the state rate to see the size of the gap you are absorbing.</li>
+          <li><strong>Subsidy gap per child</strong> — the annual difference between what a private family pays and what the state pays. Multiply by the number of subsidised children to see the total discount you are giving.</li>
+        </ul>
+        <div class="callout callout--teal"><h3>A caution about averages</h3><p>The CCDF figure is a statewide base rate. Your contract may sit above it (quality add-ons, tiered rates, a different region) or below it (part-time care, absent-day policy). Enter the rate on your rate letter, not the state average, before you make a decision.</p></div>
+        <h2>Questions</h2>
+        <div class="faq"><details><summary>Does the calculator include the parent copay?</summary><div>Yes, as a weekly amount added to the state payment. In most states the copay is collected by the provider and kept, so it is revenue; in a few the state deducts it from the payment instead. If your state deducts it, leave the copay at zero so you do not count it twice.</div></details><details><summary>Why does attendance matter if I am paid per child?</summary><div>Because staff are hired for the children who are there. A room licensed for 8 with 85% attendance usually runs 6 to 7 children, but still needs the teachers the ratio demands for that number. Attendance also drives food and supply costs.</div></details><details><summary>What counts as overhead?</summary><div>Everything that is not teaching payroll or per-child consumables: the room's share of rent or mortgage, utilities, insurance, licensing fees, software, admin time and marketing. A common starting point is 12% to 18% of revenue for a single site.</div></details><details><summary>Is a negative result always a bad contract?</summary><div>Not automatically. Subsidy places smooth enrolment, fill rooms in January and often come with quality add-ons. The point of the number is to know what the contract costs you, so you can price the private places to carry it — or negotiate.</div></details></div>
+        <p class="fine">This is an estimating tool, not accounting or legal advice. Rates, ratios and prices change; check them against your state's current rate letter and licensing rule.</p>
+      </div>
+    </section>
+    
+      <!-- AdSense slot (in-article). Set adsense.enabled=true in site.config.json to activate.
+           Keep 32px of space above and below so a unit never touches a button or a table. -->
+      <div class="ad-slot" data-ad-slot="in-article" aria-hidden="true"></div>
+    <section class="section section--tight">
+      <h2 class="subhead">Keep going</h2>
+      <ul class="inline-list"><li><a href="../../tools/ratio-payroll/">Staff-to-child ratio and payroll</a></li><li><a href="../../tools/capacity-margin/">Capacity and enrollment margin</a></li><li><a href="../../tools/tuition-rate-setting/">Private pay rate setting</a></li><li><a href="../../guides/why-subsidy-slots-lose-money/">Why subsidy slots can lose money</a></li></ul>
+    </section>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="brand" href="../../" style="margin-bottom: 10px;">
+        <span class="brand__mark"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect x="6" y="17" width="5" height="9" rx="1.5" fill="currentColor"/><rect x="13.5" y="12" width="5" height="14" rx="1.5" fill="currentColor"/><rect x="21" y="7" width="5" height="19" rx="1.5" fill="currentColor"/></svg></span>
+        <span>ChildcareRateMath</span>
+      </a>
+      <p class="footer-about">Subsidy, ratio and tuition calculators for U.S. child care centers, built on federal CCDF payment rates, state licensing rules, national price data and BLS wages. No accounts, no stored data, no sponsored rankings.</p>
+    </div>
+    <div>
+      <h3>Calculators</h3>
+      <ul><li><a href="../../tools/subsidy-vs-tuition/">Subsidy vs private tuition</a></li><li><a href="../../tools/ratio-payroll/">Ratio and payroll</a></li><li><a href="../../tools/capacity-margin/">Capacity and margin</a></li><li><a href="../../tools/tuition-rate-setting/">Tuition rate setting</a></li></ul>
+    </div>
+    <div>
+      <h3>Data</h3>
+      <ul>
+        <li><a href="../../states/">Rates by state</a></li>
+        <li><a href="../../methodology/">Method and sources</a></li>
+        <li><a href="../../guides/">Guides</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Site</h3>
+      <ul>
+        <li><a href="../../about/">About</a></li>
+        <li><a href="../../contact/">Contact</a></li>
+        <li><a href="../../privacy/">Privacy policy</a></li>
+        <li><a href="../../terms/">Terms of use</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>&copy; 2026 ChildcareRateMath. Estimates, not advice.</span>
+    <span>Data updated 2026-11-27 · Rates: ACF · Prices: Child Care Aware · Ratios: state rules</span>
+  </div>
+</footer>
+<script type="module" src="../../assets/js/app.js"></script>
+</body>
+</html>

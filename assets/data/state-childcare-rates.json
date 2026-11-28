@@ -1,0 +1,2135 @@
+{
+ "meta": {
+  "dataUpdated": "2026-11-27",
+  "ccdf": {
+   "label": "CCDF Provider Payment Rates by State, January 2025",
+   "plan": "FY 2025-2027 CCDF State Plans",
+   "source": "U.S. Department of Health and Human Services, Administration for Children and Families, Office of Child Care",
+   "url": "https://acf.gov/sites/default/files/documents/occ/CCDF-Provider-Payment-Rates-by-State.pdf",
+   "note": "Full-time weekly base payment rates for licensed center and family child care, as reported in each state's FY 2025-2027 CCDF plan (plans submitted in 2024)."
+  },
+  "prices": {
+   "label": "Average annual price of full-time center-based child care, 2024",
+   "source": "Child Care Aware of America, 2024 Price of Care",
+   "url": "https://info.childcareaware.org/hubfs/Affordability_Analysis_2024.pdf",
+   "note": "Survey of state Child Care Resource and Referral networks, January 2025, describing prices between December 2024 and March 2025."
+  },
+  "ratios": {
+   "label": "Staff-to-child ratios in licensed child care centers",
+   "source": "State child care licensing rules in effect during 2026",
+   "note": "Infant is the ratio for children under 12 months; toddler is the ratio the state lists for the 12-24 month band, with any mid-band split noted; preschool is the ratio for 3-year-olds. Age definitions differ by state."
+  },
+  "wages": {
+   "label": "Childcare workers, median hourly wage",
+   "value": 16.82,
+   "period": "May 2025",
+   "source": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook",
+   "url": "https://www.bls.gov/ooh/personal-care-and-service/childcare-workers.htm"
+  }
+ },
+ "national": {
+  "ccdfInfantCenter": 317.0,
+  "ccdfToddlerCenter": 286.5,
+  "ccdfPreschoolCenter": 234.5,
+  "marketInfant": 14995.0,
+  "marketToddler": 12883.0,
+  "marketPreschool": 11999.0,
+  "ratioInfant": 4,
+  "ratioToddler": 5,
+  "ratioPreschool": 10,
+  "teacherWage": 16.82
+ },
+ "states": [
+  {
+   "code": "AL",
+   "name": "Alabama",
+   "slug": "alabama",
+   "ccdf": {
+    "infantCenter": 195,
+    "toddlerCenter": 195,
+    "preschoolCenter": 180,
+    "infantHome": 150,
+    "toddlerHome": 150,
+    "preschoolHome": 145
+   },
+   "mrsPercentile": {
+    "infantCenter": 48,
+    "toddlerCenter": 48,
+    "preschoolCenter": 48
+   },
+   "baseShare": {
+    "infant": 2,
+    "toddler": 2,
+    "preschool": 2
+   },
+   "market": {
+    "infant": 8632,
+    "toddler": 8424,
+    "preschool": 8008
+   },
+   "ratios": {
+    "infant": 5,
+    "toddler": 5,
+    "preschool": 11,
+    "preschool4": 18
+   },
+   "ratioNote": "1:5 from birth to 18 months; 1:7 for 18-30 months; 1:11 for 30 months to 4 years.",
+   "rule": {
+    "name": "DHR Minimum Standards for Day Care Centers",
+    "url": "https://dhr.alabama.gov/wp-content/uploads/2023/04/PROPOSED-Centers-Child-Care-Licensing-and-Performance-Standards-8-26-21.pdf"
+   },
+   "agency": "Alabama Department of Human Resources",
+   "subsidyProgram": "Child Care Subsidy Program"
+  },
+  {
+   "code": "AK",
+   "name": "Alaska",
+   "slug": "alaska",
+   "ccdf": {
+    "infantCenter": 284,
+    "toddlerCenter": 287,
+    "preschoolCenter": 255,
+    "infantHome": 225,
+    "toddlerHome": 212,
+    "preschoolHome": 175
+   },
+   "mrsPercentile": {
+    "infantCenter": 9,
+    "toddlerCenter": 17,
+    "preschoolCenter": 61
+   },
+   "baseShare": {
+    "infant": 100,
+    "toddler": 100,
+    "preschool": 100
+   },
+   "market": {
+    "infant": 12107,
+    "toddler": 11304,
+    "preschool": 9883
+   },
+   "ratios": {
+    "infant": 5,
+    "toddler": 5,
+    "preschool": 10,
+    "preschool4": 10
+   },
+   "ratioNote": "1:5 from birth to 19 months; 1:6 for 19-36 months.",
+   "rule": {
+    "name": "7 AAC 57, Child Care Facilities",
+    "url": "https://www.akleg.gov/basis/aac.asp?media=print&secStart=7.57.500&secEnd=7.57.510"
+   },
+   "agency": "Alaska Department of Health, Child Care Program Office",
+   "subsidyProgram": "Alaska Child Care Assistance Program"
+  },
+  {
+   "code": "AZ",
+   "name": "Arizona",
+   "slug": "arizona",
+   "ccdf": {
+    "infantCenter": 321,
+    "toddlerCenter": 244,
+    "preschoolCenter": 210,
+    "infantHome": 200,
+    "toddlerHome": 150,
+    "preschoolHome": 150
+   },
+   "mrsPercentile": {
+    "infantCenter": 57,
+    "toddlerCenter": 44,
+    "preschoolCenter": 49
+   },
+   "baseShare": {
+    "infant": 39,
+    "toddler": 54,
+    "preschool": 93
+   },
+   "market": {
+    "infant": 15964,
+    "toddler": 13390,
+    "preschool": 11680
+   },
+   "ratios": {
+    "infant": 5,
+    "toddler": 6,
+    "preschool": 13,
+    "preschool4": 15
+   },
+   "ratioNote": "",
+   "rule": {
+    "name": "A.A.C. R9-5, Child Care Facility Rules",
+    "url": "https://apps.azsos.gov/public_services/Title_09/9-05.pdf"
+   },
+   "agency": "Arizona Department of Health Services",
+   "subsidyProgram": "Arizona DES Child Care Assistance"
+  },
+  {
+   "code": "AR",
+   "name": "Arkansas",
+   "slug": "arkansas",
+   "ccdf": {
+    "infantCenter": 195,
+    "toddlerCenter": 190,
+    "preschoolCenter": 165,
+    "infantHome": 195,
+    "toddlerHome": 190,
+    "preschoolHome": 165
+   },
+   "mrsPercentile": {
+    "infantCenter": 81,
+    "toddlerCenter": 82,
+    "preschoolCenter": 75
+   },
+   "baseShare": {
+    "infant": 80,
+    "toddler": 80,
+    "preschool": 80
+   },
+   "market": {
+    "infant": 9178,
+    "toddler": 8801,
+    "preschool": 8320
+   },
+   "ratios": {
+    "infant": 5,
+    "toddler": 5,
+    "preschool": 12,
+    "preschool4": 15
+   },
+   "ratioNote": "1:5 from birth to 18 months; 1:8 for 18-30 months; 1:12 for 30-36 months.",
+   "rule": {
+    "name": "Minimum Licensing Requirements for Child Care Centers (DCCECE)",
+    "url": "https://humanservices.arkansas.gov/divisions-shared-services/child-care-early-childhood-education/"
+   },
+   "agency": "Arkansas Division of Child Care and Early Childhood Education",
+   "subsidyProgram": "Arkansas Child Care Assistance Program"
+  },
+  {
+   "code": "CA",
+   "name": "California",
+   "slug": "california",
+   "ccdf": {
+    "infantCenter": 456,
+    "toddlerCenter": 456,
+    "preschoolCenter": 370,
+    "infantHome": 320,
+    "toddlerHome": 320,
+    "preschoolHome": 287
+   },
+   "mrsPercentile": {
+    "infantCenter": 75,
+    "toddlerCenter": 75,
+    "preschoolCenter": 75
+   },
+   "baseShare": {
+    "infant": 24,
+    "toddler": 25,
+    "preschool": 24
+   },
+   "market": {
+    "infant": 22628,
+    "toddler": null,
+    "preschool": 16665
+   },
+   "ratios": {
+    "infant": 4,
+    "toddler": 4,
+    "preschool": 12,
+    "preschool4": 12
+   },
+   "ratioNote": "1:4 from birth to 18 months; 1:6 for 18-30 months; 1:12 for 30 months to 5 years.",
+   "rule": {
+    "name": "Title 22, Division 12, Child Care Licensing",
+    "url": "https://www.cdss.ca.gov/inforesources/Rules-Regulations/Legislation-and-Regulations/Community-Care-Licensing-Regulations/Child-Care"
+   },
+   "agency": "California Department of Social Services",
+   "subsidyProgram": "CalWORKs Child Care and Alternative Payment programs"
+  },
+  {
+   "code": "CO",
+   "name": "Colorado",
+   "slug": "colorado",
+   "ccdf": {
+    "infantCenter": 360,
+    "toddlerCenter": 313,
+    "preschoolCenter": 246,
+    "infantHome": 259,
+    "toddlerHome": 259,
+    "preschoolHome": 183
+   },
+   "mrsPercentile": {
+    "infantCenter": 90,
+    "toddlerCenter": 92,
+    "preschoolCenter": 97
+   },
+   "baseShare": {
+    "infant": 100,
+    "toddler": 100,
+    "preschool": 100
+   },
+   "market": {
+    "infant": 20978,
+    "toddler": 17479,
+    "preschool": 14800
+   },
+   "ratios": {
+    "infant": 5,
+    "toddler": 5,
+    "preschool": 10,
+    "preschool4": 12
+   },
+   "ratioNote": "1:7 for 24-30 months; 1:8 for 30-36 months.",
+   "rule": {
+    "name": "12 CCR 2509-8, Rules Regulating Child Care Centers",
+    "url": "https://www.coloradosos.gov/CCR/GenerateRulePdf.do?ruleVersionId=12417&fileName=8+CCR+1402-1"
+   },
+   "agency": "Colorado Department of Early Childhood",
+   "subsidyProgram": "Colorado Child Care Assistance Program"
+  },
+  {
+   "code": "CT",
+   "name": "Connecticut",
+   "slug": "connecticut",
+   "ccdf": {
+    "infantCenter": 376,
+    "toddlerCenter": 376,
+    "preschoolCenter": 250,
+    "infantHome": 280,
+    "toddlerHome": 280,
+    "preschoolHome": 215
+   },
+   "mrsPercentile": {
+    "infantCenter": 57,
+    "toddlerCenter": 57,
+    "preschoolCenter": 41
+   },
+   "baseShare": {
+    "infant": 61,
+    "toddler": 65,
+    "preschool": 28
+   },
+   "market": {
+    "infant": 18492,
+    "toddler": 18829,
+    "preschool": 15297
+   },
+   "ratios": {
+    "infant": 4,
+    "toddler": 4,
+    "preschool": 10,
+    "preschool4": 10
+   },
+   "ratioNote": "",
+   "rule": {
+    "name": "RCSA 19a-79, Child Care Center Licensing",
+    "url": "https://eregulations.ct.gov/eRegsPortal/Browse/getDocument?guid=%7B406CF993-0200-C4F9-B08C-39A8E25176AE%7D"
+   },
+   "agency": "Connecticut Office of Early Childhood",
+   "subsidyProgram": "Care 4 Kids"
+  },
+  {
+   "code": "DE",
+   "name": "Delaware",
+   "slug": "delaware",
+   "ccdf": {
+    "infantCenter": 325,
+    "toddlerCenter": 290,
+    "preschoolCenter": 255,
+    "infantHome": 223,
+    "toddlerHome": 200,
+    "preschoolHome": 200
+   },
+   "mrsPercentile": {
+    "infantCenter": 50,
+    "toddlerCenter": 50,
+    "preschoolCenter": 50
+   },
+   "baseShare": {
+    "infant": 50,
+    "toddler": 50,
+    "preschool": 50
+   },
+   "market": {
+    "infant": 16617,
+    "toddler": 14668,
+    "preschool": 13218
+   },
+   "ratios": {
+    "infant": 4,
+    "toddler": 6,
+    "preschool": 10,
+    "preschool4": 12
+   },
+   "ratioNote": "1:4 for 24-30 months; 1:8 for 30-48 months; 1:10 for 48-60 months.",
+   "rule": {
+    "name": "DELACARE Regulations, Title 14 DE Admin. Code 933",
+    "url": "https://regulations.delaware.gov/AdminCode/title14/933"
+   },
+   "agency": "Delaware Office of Child Care Licensing",
+   "subsidyProgram": "Delaware Purchase of Care"
+  },
+  {
+   "code": "DC",
+   "name": "District of Columbia",
+   "slug": "district-of-columbia",
+   "ccdf": {
+    "infantCenter": 493,
+    "toddlerCenter": 493,
+    "preschoolCenter": 315,
+    "infantHome": 421,
+    "toddlerHome": 421,
+    "preschoolHome": 265
+   },
+   "mrsPercentile": {
+    "infantCenter": 81,
+    "toddlerCenter": 106,
+    "preschoolCenter": 93
+   },
+   "baseShare": {
+    "infant": 67,
+    "toddler": 80,
+    "preschool": 58
+   },
+   "market": {
+    "infant": 26193,
+    "toddler": 24087,
+    "preschool": 20981
+   },
+   "ratios": {
+    "infant": 4,
+    "toddler": 4,
+    "preschool": 8,
+    "preschool4": 10
+   },
+   "ratioNote": "1:4 for 24-30 months; 1:8 for 30 months to 4 years.",
+   "rule": {
+    "name": "5-A DCMR, Child Development Facilities",
+    "url": "https://osse.dc.gov/sites/default/files/dc/sites/osse/publication/attachments/Final%20Rulemaking%20for%20the%20Licensing%20of%20Child%20Development%20Facilities.pdf"
+   },
+   "agency": "DC Office of the State Superintendent of Education",
+   "subsidyProgram": "DC Child Care Subsidy Program"
+  },
+  {
+   "code": "FL",
+   "name": "Florida",
+   "slug": "florida",
+   "ccdf": {
+    "infantCenter": 276,
+    "toddlerCenter": 204,
+    "preschoolCenter": 140,
+    "infantHome": 276,
+    "toddlerHome": 204,
+    "preschoolHome": 140
+   },
+   "mrsPercentile": {
+    "infantCenter": 77,
+    "toddlerCenter": 58,
+    "preschoolCenter": 36
+   },
+   "baseShare": {
+    "infant": 100,
+    "toddler": 100,
+    "preschool": 100
+   },
+   "market": {
+    "infant": 13011,
+    "toddler": 11461,
+    "preschool": 9409
+   },
+   "ratios": {
+    "infant": 4,
+    "toddler": 6,
+    "preschool": 15,
+    "preschool4": 20
+   },
+   "ratioNote": "",
+   "rule": {
+    "name": "Child Care Facility Handbook, s. 402.305 F.S.",
+    "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0400-0499/0402/Sections/0402.305.html"
+   },
+   "agency": "Florida Department of Children and Families",
+   "subsidyProgram": "School Readiness Program"
+  },
+  {
+   "code": "GA",
+   "name": "Georgia",
+   "slug": "georgia",
+   "ccdf": {
+    "infantCenter": 260,
+    "toddlerCenter": 248,
+    "preschoolCenter": 221,
+    "infantHome": 199,
+    "toddlerHome": 188,
+    "preschoolHome": 180
+   },
+   "mrsPercentile": {
+    "infantCenter": 60,
+    "toddlerCenter": 60,
+    "preschoolCenter": 60
+   },
+   "baseShare": {
+    "infant": 35,
+    "toddler": 35,
+    "preschool": 35
+   },
+   "market": {
+    "infant": 11066,
+    "toddler": 10537,
+    "preschool": 9573
+   },
+   "ratios": {
+    "infant": 6,
+    "toddler": 8,
+    "preschool": 15,
+    "preschool4": 18
+   },
+   "ratioNote": "",
+   "rule": {
+    "name": "DECAL Child Care Learning Center Rules",
+    "url": "https://www.decal.ga.gov/documents/attachments/CCLCRulesandRegulations.pdf"
+   },
+   "agency": "Georgia Department of Early Care and Learning",
+   "subsidyProgram": "CAPS (Childcare and Parent Services)"
+  },
+  {
+   "code": "HI",
+   "name": "Hawaii",
+   "slug": "hawaii",
+   "ccdf": {
+    "infantCenter": 400,
+    "toddlerCenter": 400,
+    "preschoolCenter": 183,
+    "infantHome": 150,
+    "toddlerHome": 150,
+    "preschoolHome": 138
+   },
+   "mrsPercentile": {
+    "infantCenter": 43,
+    "toddlerCenter": 43,
+    "preschoolCenter": 14
+   },
+   "baseShare": {
+    "infant": 100,
+    "toddler": 100,
+    "preschool": 100
+   },
+   "market": {
+    "infant": 24115,
+    "toddler": 18852,
+    "preschool": 13992
+   },
+   "ratios": {
+    "infant": 4,
+    "toddler": 5,
+    "preschool": 12,
+    "preschool4": 16
+   },
+   "ratioNote": "",
+   "rule": {
+    "name": "HAR Title 17, Chapter 892, Group Child Care Centers",
+    "url": "https://humanservices.hawaii.gov/bessd/files/2024/09/Licensing-of-Group-Child-Care-Centers-and-Group-Child-Care-Homes-Chapter-17-892.2-6-6-24.pdf"
+   },
+   "agency": "Hawaii Department of Human Services",
+   "subsidyProgram": "Child Care Subsidy Program"
+  },
+  {
+   "code": "ID",
+   "name": "Idaho",
+   "slug": "idaho",
+   "ccdf": {
+    "infantCenter": 241,
+    "toddlerCenter": 241,
+    "preschoolCenter": 204,
+    "infantHome": 159,
+    "toddlerHome": 159,
+    "preschoolHome": 151
+   },
+   "mrsPercentile": {
+    "infantCenter": 27,
+    "toddlerCenter": 27,
+    "preschoolCenter": 26
+   },
+   "baseShare": {
+    "infant": 100,
+    "toddler": 100,
+    "preschool": 100
+   },
+   "market": {
+    "infant": 10608,
+    "toddler": 9996,
+    "preschool": 9201
+   },
+   "ratios": {
+    "infant": 6,
+    "toddler": 6,
+    "preschool": 13,
+    "preschool4": 13
+   },
+   "ratioNote": "",
+   "rule": {
+    "name": "IDAPA 16.06.02, Child Care Licensing",
+    "url": "https://healthandwelfare.idaho.gov/services-programs/child-care"
+   },
+   "agency": "Idaho Department of Health and Welfare",
+   "subsidyProgram": "Idaho Child Care Program"
+  },
+  {
+   "code": "IL",
+   "name": "Illinois",
+   "slug": "illinois",
+   "ccdf": {
+    "infantCenter": 335,
+    "toddlerCenter": 335,
+    "preschoolCenter": 230,
+    "infantHome": 264,
+    "toddlerHome": 264,
+    "preschoolHome": 224
+   },
+   "mrsPercentile": {
+    "infantCenter": 50,
+    "toddlerCenter": 50,
+    "preschoolCenter": 41
+   },
+   "baseShare": {
+    "infant": 64,
+    "toddler": 64,
+    "preschool": 64
+   },
+   "market": {
+    "infant": 19807,
+    "toddler": 18736,
+    "preschool": 17238
+   },
+   "ratios": {
+    "infant": 4,
+    "toddler": 4,
+    "preschool": 10,
+    "preschool4": 10
+   },
+   "ratioNote": "1:4 from birth to 15 months; 1:5 for 15-24 months.",
+   "rule": {
+    "name": "89 Ill. Adm. Code 407, Licensing Standards for Day Care Centers",
+    "url": "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/rules/rules-407.pdf"
+   },
+   "agency": "Illinois Department of Children and Family Services",
+   "subsidyProgram": "Child Care Assistance Program"
+  },
+  {
+   "code": "IN",
+   "name": "Indiana",
+   "slug": "indiana",
+   "ccdf": {
+    "infantCenter": 416,
+    "toddlerCenter": 327,
+    "preschoolCenter": 231,
+    "infantHome": 156,
+    "toddlerHome": 150,
+    "preschoolHome": 143
+   },
+   "mrsPercentile": {
+    "infantCenter": 99,
+    "toddlerCenter": 95,
+    "preschoolCenter": 61
+   },
+   "baseShare": {
+    "infant": 29,
+    "toddler": 26,
+    "preschool": 26
+   },
+   "market": {
+    "infant": 16478,
+    "toddler": 16002,
+    "preschool": 12531
+   },
+   "ratios": {
+    "infant": 5,
+    "toddler": 5,
+    "preschool": 11,
+    "preschool4": 13
+   },
+   "ratioNote": "1:5 for 12-18 months; 1:6 for 18-24 months; 1:8 for 24-30 months; 1:9 for 30-36 months.",
+   "rule": {
+    "name": "470 IAC 3-4.7, Child Care Center Licensing",
+    "url": "https://iar.iga.in.gov/code/2026/470/3"
+   },
+   "agency": "Indiana Family and Social Services Administration",
+   "subsidyProgram": "Child Care Development Fund voucher"
+  },
+  {
+   "code": "IA",
+   "name": "Iowa",
+   "slug": "iowa",
+   "ccdf": {
+    "infantCenter": 257,
+    "toddlerCenter": 257,
+    "preschoolCenter": 195,
+    "infantHome": 166,
+    "toddlerHome": 166,
+    "preschoolHome": 150
+   },
+   "mrsPercentile": {
+    "infantCenter": 75,
+    "toddlerCenter": 75,
+    "preschoolCenter": 65
+   },
+   "baseShare": {
+    "infant": 85,
+    "toddler": 85,
+    "preschool": 85
+   },
+   "market": {
+    "infant": 12694,
+    "toddler": 11729,
+    "preschool": 10100
+   },
+   "ratios": {
+    "infant": 4,
+    "toddler": 4,
+    "preschool": 10,
+    "preschool4": 12
+   },
+   "ratioNote": "",
+   "rule": {
+    "name": "IAC 441 Chapter 109, Child Care Centers",
+    "url": "https://www.legis.iowa.gov/docs/ACO/chapter/441.109.pdf"
+   },
+   "agency": "Iowa Department of Health and Human Services",
+   "subsidyProgram": "Child Care Assistance"
+  },
+  {
+   "code": "KS",
+   "name": "Kansas",
+   "slug": "kansas",
+   "ccdf": {
+    "infantCenter": 314,
+    "toddlerCenter": 264,
+    "preschoolCenter": 207,
+    "infantHome": 188,
+    "toddlerHome": 169,
+    "preschoolHome": 169
+   },
+   "mrsPercentile": {
+    "infantCenter": 90,
+    "toddlerCenter": 85,
+    "preschoolCenter": 75
+   },
+   "baseShare": {
+    "infant": 30,
+    "toddler": 43,
+    "preschool": 43
+   },
+   "market": {
+    "infant": 15156,
+    "toddler": 11071,
+    "preschool": 9217
+   },
+   "ratios": {
+    "infant": 3,
+    "toddler": 6,
+    "preschool": 12,
+    "preschool4": 12
+   },
+   "ratioNote": "1:6 for 12-30 months; 1:12 for 30 months to 5 years.",
+   "rule": {
+    "name": "K.A.R. 28-4, Child Care Licensing Regulations",
+    "url": "https://www.kdhe.ks.gov/DocumentCenter/View/15396/Preschools--Child-Care-Centers-Regulation-Book-PDF"
+   },
+   "agency": "Kansas Department of Health and Environment",
+   "subsidyProgram": "Child Care Subsidy Program"
+  },
+  {
+   "code": "KY",
+   "name": "Kentucky",
+   "slug": "kentucky",
+   "ccdf": {
+    "infantCenter": 235,
+    "toddlerCenter": 235,
+    "preschoolCenter": 205,
+    "infantHome": 180,
+    "toddlerHome": 180,
+    "preschoolHome": 170
+   },
+   "mrsPercentile": {
+    "infantCenter": 78,
+    "toddlerCenter": 81,
+    "preschoolCenter": 79
+   },
+   "baseShare": {
+    "infant": 50,
+    "toddler": 51,
+    "preschool": 56
+   },
+   "market": {
+    "infant": 12740,
+    "toddler": 12220,
+    "preschool": 10712
+   },
+   "ratios": {
+    "infant": 5,
+    "toddler": 6,
+    "preschool": 12,
+    "preschool4": 14
+   },
+   "ratioNote": "",
+   "rule": {
+    "name": "922 KAR 2:090, Child-Care Center Licensure",
+    "url": "https://apps.legislature.ky.gov/law/kar/titles/922/002/120/"
+   },
+   "agency": "Kentucky Cabinet for Health and Family Services",
+   "subsidyProgram": "Child Care Assistance Program"
+  },
+  {
+   "code": "LA",
+   "name": "Louisiana",
+   "slug": "louisiana",
+   "ccdf": {
+    "infantCenter": 340,
+    "toddlerCenter": 210,
+    "preschoolCenter": 158,
+    "infantHome": 305,
+    "toddlerHome": 210,
+    "preschoolHome": 145
+   },
+   "mrsPercentile": {
+    "infantCenter": 90,
+    "toddlerCenter": 75,
+    "preschoolCenter": 44
+   },
+   "baseShare": {
+    "infant": 100,
+    "toddler": 100,
+    "preschool": 100
+   },
+   "market": {
+    "infant": 10847,
+    "toddler": 9997,
+    "preschool": 9378
+   },
+   "ratios": {
+    "infant": 5,
+    "toddler": 7,
+    "preschool": 13,
+    "preschool4": 15
+   },
+   "ratioNote": "",
+   "rule": {
+    "name": "LAC 28:CLXI, Early Learning Center Licensing",
+    "url": "https://www.doa.la.gov/media/iuzgjape/28v161.docx"
+   },
+   "agency": "Louisiana Department of Education",
+   "subsidyProgram": "Louisiana Child Care Assistance Program"
+  },
+  {
+   "code": "ME",
+   "name": "Maine",
+   "slug": "maine",
+   "ccdf": {
+    "infantCenter": 330,
+    "toddlerCenter": 320,
+    "preschoolCenter": 300,
+    "infantHome": 245,
+    "toddlerHome": 231,
+    "preschoolHome": 225
+   },
+   "mrsPercentile": {
+    "infantCenter": 50,
+    "toddlerCenter": 50,
+    "preschoolCenter": 50
+   },
+   "baseShare": {
+    "infant": 75,
+    "toddler": 75,
+    "preschool": 75
+   },
+   "market": {
+    "infant": 15730,
+    "toddler": 14820,
+    "preschool": 14144
+   },
+   "ratios": {
+    "infant": 4,
+    "toddler": 5,
+    "preschool": 7,
+    "preschool4": 10
+   },
+   "ratioNote": "1:5 for 12-30 months; 1:7 for 30-42 months.",
+   "rule": {
+    "name": "10-148 CMR Chapter 32, Child Care Facility Licensing",
+    "url": "https://www.maine.gov/dhhs/sites/maine.gov.dhhs/files/inline-files/10-148%20Ch.%2032%20Child%20Care%20Facility%20Licensing%20Rule%20Effective%209-27-21_jpf%20edits.pdf"
+   },
+   "agency": "Maine Department of Health and Human Services",
+   "subsidyProgram": "Child Care Subsidy Program"
+  },
+  {
+   "code": "MD",
+   "name": "Maryland",
+   "slug": "maryland",
+   "ccdf": {
+    "infantCenter": null,
+    "toddlerCenter": null,
+    "preschoolCenter": null,
+    "infantHome": null,
+    "toddlerHome": null,
+    "preschoolHome": null
+   },
+   "mrsPercentile": {
+    "infantCenter": null,
+    "toddlerCenter": null,
+    "preschoolCenter": null
+   },
+   "baseShare": {
+    "infant": null,
+    "toddler": null,
+    "preschool": null
+   },
+   "market": {
+    "infant": 25321,
+    "toddler": 22594,
+    "preschool": 15601
+   },
+   "ratios": {
+    "infant": 3,
+    "toddler": 3,
+    "preschool": 10,
+    "preschool4": 10
+   },
+   "ratioNote": "",
+   "rule": {
+    "name": "COMAR 13A.16, Child Care Centers",
+    "url": "https://regs.maryland.gov/us/md/exec/comar/13A.16.08.03"
+   },
+   "agency": "Maryland State Department of Education",
+   "subsidyProgram": "Child Care Scholarship program"
+  },
+  {
+   "code": "MA",
+   "name": "Massachusetts",
+   "slug": "massachusetts",
+   "ccdf": {
+    "infantCenter": 510,
+    "toddlerCenter": 424,
+    "preschoolCenter": 290,
+    "infantHome": 292,
+    "toddlerHome": 292,
+    "preschoolHome": 233
+   },
+   "mrsPercentile": {
+    "infantCenter": 72,
+    "toddlerCenter": 52,
+    "preschoolCenter": 46
+   },
+   "baseShare": {
+    "infant": 100,
+    "toddler": 100,
+    "preschool": 100
+   },
+   "market": {
+    "infant": 26343,
+    "toddler": 24314,
+    "preschool": 20669
+   },
+   "ratios": {
+    "infant": 3,
+    "toddler": 4,
+    "preschool": 10,
+    "preschool4": 10
+   },
+   "ratioNote": "1:3 from birth to 15 months; 1:4 for 15-33 months; 1:10 for 33 months to 5 years.",
+   "rule": {
+    "name": "606 CMR 7.00, Standards for Licensure",
+    "url": "https://www.mass.gov/doc/family-group-school-age-child-care-programs-606-cmr-7/download"
+   },
+   "agency": "Massachusetts Department of Early Education and Care",
+   "subsidyProgram": "Child Care Financial Assistance"
+  },
+  {
+   "code": "MI",
+   "name": "Michigan",
+   "slug": "michigan",
+   "ccdf": {
+    "infantCenter": 353,
+    "toddlerCenter": 353,
+    "preschoolCenter": 281,
+    "infantHome": 225,
+    "toddlerHome": 225,
+    "preschoolHome": 225
+   },
+   "mrsPercentile": {
+    "infantCenter": 75,
+    "toddlerCenter": 75,
+    "preschoolCenter": 75
+   },
+   "baseShare": {
+    "infant": 45,
+    "toddler": 45,
+    "preschool": 45
+   },
+   "market": {
+    "infant": 13454,
+    "toddler": 13555,
+    "preschool": 12246
+   },
+   "ratios": {
+    "infant": 4,
+    "toddler": 4,
+    "preschool": 10,
+    "preschool4": 12
+   },
+   "ratioNote": "1:4 from birth to 30 months; 1:8 for 30-36 months.",
+   "rule": {
+    "name": "Child Care Center Licensing Rules, R 400.8101-8193",
+    "url": "https://www.michigan.gov/mileap/-/media/Project/Websites/mileap/Documents/Early-Childhood-Education/CCLB/Licensing-Rules-and-Statutes/Center-Rules/FINAL-2025-Child-Care-Center-Licensing-Rule-Set.pdf"
+   },
+   "agency": "Michigan Department of Lifelong Education, Advancement, and Potential",
+   "subsidyProgram": "Child Development and Care subsidy"
+  },
+  {
+   "code": "MN",
+   "name": "Minnesota",
+   "slug": "minnesota",
+   "ccdf": {
+    "infantCenter": 427,
+    "toddlerCenter": 385,
+    "preschoolCenter": 332,
+    "infantHome": 225,
+    "toddlerHome": 215,
+    "preschoolHome": 200
+   },
+   "mrsPercentile": {
+    "infantCenter": 81,
+    "toddlerCenter": 82,
+    "preschoolCenter": 81
+   },
+   "baseShare": {
+    "infant": 22,
+    "toddler": 23,
+    "preschool": 22
+   },
+   "market": {
+    "infant": 20421,
+    "toddler": 18042,
+    "preschool": 15733
+   },
+   "ratios": {
+    "infant": 4,
+    "toddler": 4,
+    "preschool": 10,
+    "preschool4": 10
+   },
+   "ratioNote": "1:4 from birth to 16 months; 1:7 for 16-33 months.",
+   "rule": {
+    "name": "MN Rules Chapter 9503, Child Care Center Licensing",
+    "url": "https://www.revisor.mn.gov/rules/9503.0040/"
+   },
+   "agency": "Minnesota Department of Human Services",
+   "subsidyProgram": "Child Care Assistance Program"
+  },
+  {
+   "code": "MS",
+   "name": "Mississippi",
+   "slug": "mississippi",
+   "ccdf": {
+    "infantCenter": 167,
+    "toddlerCenter": 160,
+    "preschoolCenter": 150,
+    "infantHome": 140,
+    "toddlerHome": 131,
+    "preschoolHome": 125
+   },
+   "mrsPercentile": {
+    "infantCenter": 75,
+    "toddlerCenter": 75,
+    "preschoolCenter": 75
+   },
+   "baseShare": {
+    "infant": 100,
+    "toddler": 100,
+    "preschool": 100
+   },
+   "market": {
+    "infant": 7696,
+    "toddler": 7254,
+    "preschool": 6864
+   },
+   "ratios": {
+    "infant": 5,
+    "toddler": 9,
+    "preschool": 14,
+    "preschool4": 16
+   },
+   "ratioNote": "",
+   "rule": {
+    "name": "MSDH Child Care Facilities Licensure Regulations",
+    "url": "https://msdh.ms.gov/resources/media/78.pdf"
+   },
+   "agency": "Mississippi State Department of Health",
+   "subsidyProgram": "Child Care Payment Program"
+  },
+  {
+   "code": "MO",
+   "name": "Missouri",
+   "slug": "missouri",
+   "ccdf": {
+    "infantCenter": 450,
+    "toddlerCenter": 295,
+    "preschoolCenter": 210,
+    "infantHome": 295,
+    "toddlerHome": 295,
+    "preschoolHome": 170
+   },
+   "mrsPercentile": {
+    "infantCenter": 100,
+    "toddlerCenter": 100,
+    "preschoolCenter": 65
+   },
+   "baseShare": {
+    "infant": 53,
+    "toddler": 53,
+    "preschool": 53
+   },
+   "market": {
+    "infant": 13780,
+    "toddler": 11700,
+    "preschool": 9568
+   },
+   "ratios": {
+    "infant": 4,
+    "toddler": 4,
+    "preschool": 10,
+    "preschool4": 10
+   },
+   "ratioNote": "",
+   "rule": {
+    "name": "19 CSR 30-62, Child Care Center Licensing",
+    "url": "https://www.sos.mo.gov/CMSImages/AdRules/csr/current/5csr/5c25-500.pdf"
+   },
+   "agency": "Missouri Department of Health and Senior Services",
+   "subsidyProgram": "Child Care Subsidy"
+  },
+  {
+   "code": "MT",
+   "name": "Montana",
+   "slug": "montana",
+   "ccdf": {
+    "infantCenter": 290,
+    "toddlerCenter": 290,
+    "preschoolCenter": 275,
+    "infantHome": 225,
+    "toddlerHome": 225,
+    "preschoolHome": 200
+   },
+   "mrsPercentile": {
+    "infantCenter": 75,
+    "toddlerCenter": 75,
+    "preschoolCenter": 75
+   },
+   "baseShare": {
+    "infant": 100,
+    "toddler": 100,
+    "preschool": 100
+   },
+   "market": {
+    "infant": 15080,
+    "toddler": 15080,
+    "preschool": 14300
+   },
+   "ratios": {
+    "infant": 4,
+    "toddler": 6,
+    "preschool": 10,
+    "preschool4": 10
+   },
+   "ratioNote": "",
+   "rule": {
+    "name": "ARM Title 37, Chapter 95, Child Care Licensing",
+    "url": "https://rules.mt.gov/browse/collections/aec52c46-128e-4279-9068-8af5d5432d74/policies/9115d9cd-2786-4088-ad4d-7db512a303f1"
+   },
+   "agency": "Montana Department of Public Health and Human Services",
+   "subsidyProgram": "Best Beginnings Child Care Scholarship"
+  },
+  {
+   "code": "NE",
+   "name": "Nebraska",
+   "slug": "nebraska",
+   "ccdf": {
+    "infantCenter": 291,
+    "toddlerCenter": 258,
+    "preschoolCenter": 233,
+    "infantHome": 178,
+    "toddlerHome": 175,
+    "preschoolHome": 175
+   },
+   "mrsPercentile": {
+    "infantCenter": 75,
+    "toddlerCenter": 75,
+    "preschoolCenter": 75
+   },
+   "baseShare": {
+    "infant": 50,
+    "toddler": 54,
+    "preschool": 53
+   },
+   "market": {
+    "infant": 18147,
+    "toddler": 17184,
+    "preschool": 15738
+   },
+   "ratios": {
+    "infant": 4,
+    "toddler": 4,
+    "preschool": 10,
+    "preschool4": 12
+   },
+   "ratioNote": "1:4 from birth to 18 months; 1:6 for 18-36 months.",
+   "rule": {
+    "name": "Title 391 NAC 3, Children's Services Licensing",
+    "url": "https://rules.nebraska.gov/rules?agencyId=37&titleId=179"
+   },
+   "agency": "Nebraska Department of Health and Human Services",
+   "subsidyProgram": "Child Care Subsidy"
+  },
+  {
+   "code": "NV",
+   "name": "Nevada",
+   "slug": "nevada",
+   "ccdf": {
+    "infantCenter": 313,
+    "toddlerCenter": 285,
+    "preschoolCenter": 258,
+    "infantHome": 225,
+    "toddlerHome": 225,
+    "preschoolHome": 233
+   },
+   "mrsPercentile": {
+    "infantCenter": 73,
+    "toddlerCenter": 67,
+    "preschoolCenter": 68
+   },
+   "baseShare": {
+    "infant": 55,
+    "toddler": 78,
+    "preschool": 98
+   },
+   "market": {
+    "infant": 12659,
+    "toddler": 11442,
+    "preschool": 10605
+   },
+   "ratios": {
+    "infant": 4,
+    "toddler": 6,
+    "preschool": 12,
+    "preschool4": 13
+   },
+   "ratioNote": "1:4 from birth to 9 months; 1:6 for 9-24 months; 1:9 for age 2.",
+   "rule": {
+    "name": "NAC 432A, Child Care Facilities",
+    "url": "https://www.leg.state.nv.us/nac/nac-432a.html"
+   },
+   "agency": "Nevada Division of Public and Behavioral Health",
+   "subsidyProgram": "Nevada Child Care Subsidy program"
+  },
+  {
+   "code": "NH",
+   "name": "New Hampshire",
+   "slug": "new-hampshire",
+   "ccdf": {
+    "infantCenter": 344,
+    "toddlerCenter": 317,
+    "preschoolCenter": 280,
+    "infantHome": 250,
+    "toddlerHome": 250,
+    "preschoolHome": 250
+   },
+   "mrsPercentile": {
+    "infantCenter": 75,
+    "toddlerCenter": 75,
+    "preschoolCenter": 75
+   },
+   "baseShare": {
+    "infant": 100,
+    "toddler": 100,
+    "preschool": 100
+   },
+   "market": {
+    "infant": 16040,
+    "toddler": 14870,
+    "preschool": 13042
+   },
+   "ratios": {
+    "infant": 4,
+    "toddler": 5,
+    "preschool": 8,
+    "preschool4": 12
+   },
+   "ratioNote": "",
+   "rule": {
+    "name": "He-C 4002, Child Care Program Licensing Rules",
+    "url": "https://gc.nh.gov/rules/state_agencies/he-c4000.html"
+   },
+   "agency": "New Hampshire Department of Health and Human Services",
+   "subsidyProgram": "Child Care Scholarship Program"
+  },
+  {
+   "code": "NJ",
+   "name": "New Jersey",
+   "slug": "new-jersey",
+   "ccdf": {
+    "infantCenter": 363,
+    "toddlerCenter": 323,
+    "preschoolCenter": 289,
+    "infantHome": 278,
+    "toddlerHome": 278,
+    "preschoolHome": 244
+   },
+   "mrsPercentile": {
+    "infantCenter": 50,
+    "toddlerCenter": 50,
+    "preschoolCenter": 50
+   },
+   "baseShare": {
+    "infant": 100,
+    "toddler": 100,
+    "preschool": 100
+   },
+   "market": {
+    "infant": 20213,
+    "toddler": 19448,
+    "preschool": 17503
+   },
+   "ratios": {
+    "infant": 4,
+    "toddler": 4,
+    "preschool": 10,
+    "preschool4": 12
+   },
+   "ratioNote": "1:4 from birth to 18 months; 1:6 for 18-30 months.",
+   "rule": {
+    "name": "N.J.A.C. 3A:52, Manual of Requirements for Child Care Centers",
+    "url": "https://www.nj.gov/dcf/documents/providers/licensing/laws/CCCmanual.pdf"
+   },
+   "agency": "New Jersey Department of Children and Families",
+   "subsidyProgram": "Child Care Assistance Program"
+  },
+  {
+   "code": "NM",
+   "name": "New Mexico",
+   "slug": "new-mexico",
+   "ccdf": {
+    "infantCenter": 248,
+    "toddlerCenter": 179,
+    "preschoolCenter": 162,
+    "infantHome": 254,
+    "toddlerHome": 248,
+    "preschoolHome": 201
+   },
+   "mrsPercentile": {
+    "infantCenter": 87,
+    "toddlerCenter": 85,
+    "preschoolCenter": 84
+   },
+   "baseShare": {
+    "infant": 22,
+    "toddler": 22,
+    "preschool": 22
+   },
+   "market": {
+    "infant": null,
+    "toddler": null,
+    "preschool": null
+   },
+   "ratios": {
+    "infant": 6,
+    "toddler": 6,
+    "preschool": 12,
+    "preschool4": 12
+   },
+   "ratioNote": "",
+   "rule": {
+    "name": "NMAC 8.16.2, Child Care Licensing",
+    "url": "https://www.nmececd.org/child-care/"
+   },
+   "agency": "New Mexico Early Childhood Education and Care Department",
+   "subsidyProgram": "Child Care Assistance"
+  },
+  {
+   "code": "NY",
+   "name": "New York",
+   "slug": "new-york",
+   "ccdf": {
+    "infantCenter": 500,
+    "toddlerCenter": 450,
+    "preschoolCenter": 439,
+    "infantHome": 400,
+    "toddlerHome": 350,
+    "preschoolHome": 325
+   },
+   "mrsPercentile": {
+    "infantCenter": 80,
+    "toddlerCenter": 80,
+    "preschoolCenter": 80
+   },
+   "baseShare": {
+    "infant": null,
+    "toddler": null,
+    "preschool": null
+   },
+   "market": {
+    "infant": 20439,
+    "toddler": 18661,
+    "preschool": 17343
+   },
+   "ratios": {
+    "infant": 3,
+    "toddler": 4,
+    "preschool": 7,
+    "preschool4": 8
+   },
+   "ratioNote": "1:3 from birth to 2 months; 1:4 for 2-18 months; 1:5 for 18-36 months.",
+   "rule": {
+    "name": "18 NYCRR Part 418, Child Day Care Centers",
+    "url": "https://ocfs.ny.gov/programs/childcare/regulations/418-1-DCC.pdf"
+   },
+   "agency": "New York State Office of Children and Family Services",
+   "subsidyProgram": "Child Care Assistance Program (CCAP)"
+  },
+  {
+   "code": "NC",
+   "name": "North Carolina",
+   "slug": "north-carolina",
+   "ccdf": {
+    "infantCenter": 327,
+    "toddlerCenter": 311,
+    "preschoolCenter": 297,
+    "infantHome": 198,
+    "toddlerHome": 218,
+    "preschoolHome": 216
+   },
+   "mrsPercentile": {
+    "infantCenter": 35,
+    "toddlerCenter": 35,
+    "preschoolCenter": 80
+   },
+   "baseShare": {
+    "infant": 3,
+    "toddler": 14,
+    "preschool": 9
+   },
+   "market": {
+    "infant": 12370,
+    "toddler": 11694,
+    "preschool": 10381
+   },
+   "ratios": {
+    "infant": 5,
+    "toddler": 6,
+    "preschool": 15,
+    "preschool4": 20
+   },
+   "ratioNote": "",
+   "rule": {
+    "name": "10A NCAC 09, Child Care Rules",
+    "url": "https://ncchildcare.ncdhhs.gov/Portals/0/documents/pdf/C/Chapter_9_Child_Care_Rules_Effective_July_1_2025.pdf"
+   },
+   "agency": "NC Department of Health and Human Services, Division of Child Development and Early Education",
+   "subsidyProgram": "Child Care Subsidy"
+  },
+  {
+   "code": "ND",
+   "name": "North Dakota",
+   "slug": "north-dakota",
+   "ccdf": {
+    "infantCenter": 320,
+    "toddlerCenter": 311,
+    "preschoolCenter": 260,
+    "infantHome": 245,
+    "toddlerHome": 245,
+    "preschoolHome": 213
+   },
+   "mrsPercentile": {
+    "infantCenter": 76,
+    "toddlerCenter": 88,
+    "preschoolCenter": 75
+   },
+   "baseShare": {
+    "infant": 100,
+    "toddler": 100,
+    "preschool": 100
+   },
+   "market": {
+    "infant": 12299,
+    "toddler": 11580,
+    "preschool": 10869
+   },
+   "ratios": {
+    "infant": 4,
+    "toddler": 4,
+    "preschool": 7,
+    "preschool4": 10
+   },
+   "ratioNote": "1:4 from birth to 18 months; 1:5 for 18-36 months.",
+   "rule": {
+    "name": "NDAC Chapter 75-03-10, Early Childhood Services",
+    "url": "https://ndlegis.gov/information/acdata/pdf/75-03-10.pdf"
+   },
+   "agency": "North Dakota Health and Human Services",
+   "subsidyProgram": "Child Care Assistance Program"
+  },
+  {
+   "code": "OH",
+   "name": "Ohio",
+   "slug": "ohio",
+   "ccdf": {
+    "infantCenter": 265,
+    "toddlerCenter": 235,
+    "preschoolCenter": 210,
+    "infantHome": 182,
+    "toddlerHome": 175,
+    "preschoolHome": 160
+   },
+   "mrsPercentile": {
+    "infantCenter": 35,
+    "toddlerCenter": 35,
+    "preschoolCenter": 35
+   },
+   "baseShare": {
+    "infant": 14,
+    "toddler": 13,
+    "preschool": 14
+   },
+   "market": {
+    "infant": 13780,
+    "toddler": 12376,
+    "preschool": 11752
+   },
+   "ratios": {
+    "infant": 5,
+    "toddler": 6,
+    "preschool": 12,
+    "preschool4": 14
+   },
+   "ratioNote": "1:6 for 12-18 months; 1:7 for 18-30 months; 1:8 for 30-36 months.",
+   "rule": {
+    "name": "OAC 5101:2-12, Child Care Center Licensing",
+    "url": "https://codes.ohio.gov/ohio-administrative-code/rule-5180:2-12-18"
+   },
+   "agency": "Ohio Department of Job and Family Services",
+   "subsidyProgram": "Child Care Choice and Step Up To Quality"
+  },
+  {
+   "code": "OK",
+   "name": "Oklahoma",
+   "slug": "oklahoma",
+   "ccdf": {
+    "infantCenter": 215,
+    "toddlerCenter": 193,
+    "preschoolCenter": 139,
+    "infantHome": 168,
+    "toddlerHome": 168,
+    "preschoolHome": 139
+   },
+   "mrsPercentile": {
+    "infantCenter": 86,
+    "toddlerCenter": 79,
+    "preschoolCenter": 54
+   },
+   "baseShare": {
+    "infant": null,
+    "toddler": null,
+    "preschool": null
+   },
+   "market": {
+    "infant": 10809,
+    "toddler": 10060,
+    "preschool": 9415
+   },
+   "ratios": {
+    "infant": 4,
+    "toddler": 6,
+    "preschool": 12,
+    "preschool4": 15
+   },
+   "ratioNote": "",
+   "rule": {
+    "name": "OAC 340:110, Licensing Requirements for Child Care Programs",
+    "url": "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/okdhs-publication-library/14-05_LicensingRequirementsforChildCarePrograms_ccs_07312025.pdf"
+   },
+   "agency": "Oklahoma Department of Human Services",
+   "subsidyProgram": "Child Care Subsidy Program"
+  },
+  {
+   "code": "OR",
+   "name": "Oregon",
+   "slug": "oregon",
+   "ccdf": {
+    "infantCenter": 464,
+    "toddlerCenter": 464,
+    "preschoolCenter": 349,
+    "infantHome": 421,
+    "toddlerHome": 421,
+    "preschoolHome": 341
+   },
+   "mrsPercentile": {
+    "infantCenter": 80,
+    "toddlerCenter": 80,
+    "preschoolCenter": 80
+   },
+   "baseShare": {
+    "infant": 49,
+    "toddler": 51,
+    "preschool": 57
+   },
+   "market": {
+    "infant": 19500,
+    "toddler": 17368,
+    "preschool": 13260
+   },
+   "ratios": {
+    "infant": 4,
+    "toddler": 4,
+    "preschool": 10,
+    "preschool4": 10
+   },
+   "ratioNote": "1:4 for 12-24 months; 1:5 for 24-36 months.",
+   "rule": {
+    "name": "OAR 414-300, Certified Child Care Centers",
+    "url": "https://www.oregon.gov/delc/providers/CCLD_Library/CCLD-0084-Rules-for-Certified-Child-Care-Centers-EN.pdf"
+   },
+   "agency": "Oregon Department of Early Learning and Care",
+   "subsidyProgram": "Employment Related Day Care (ERDC)"
+  },
+  {
+   "code": "PA",
+   "name": "Pennsylvania",
+   "slug": "pennsylvania",
+   "ccdf": {
+    "infantCenter": 298,
+    "toddlerCenter": 281,
+    "preschoolCenter": 250,
+    "infantHome": 275,
+    "toddlerHome": 259,
+    "preschoolHome": 232
+   },
+   "mrsPercentile": {
+    "infantCenter": 60,
+    "toddlerCenter": 60,
+    "preschoolCenter": 60
+   },
+   "baseShare": {
+    "infant": 25,
+    "toddler": 25,
+    "preschool": 25
+   },
+   "market": {
+    "infant": 14910,
+    "toddler": 14180,
+    "preschool": 12453
+   },
+   "ratios": {
+    "infant": 4,
+    "toddler": 5,
+    "preschool": 10,
+    "preschool4": 10
+   },
+   "ratioNote": "1:5 for ages 1-2; 1:6 for ages 2-3.",
+   "rule": {
+    "name": "55 Pa. Code Chapter 3270, Child Day Care Centers",
+    "url": "https://www.pacodeandbulletin.gov/secure/pacode/data/055/chapter3270/055_3270.pdf"
+   },
+   "agency": "Pennsylvania Office of Child Development and Early Learning",
+   "subsidyProgram": "Child Care Works"
+  },
+  {
+   "code": "RI",
+   "name": "Rhode Island",
+   "slug": "rhode-island",
+   "ccdf": {
+    "infantCenter": 278,
+    "toddlerCenter": 278,
+    "preschoolCenter": 236,
+    "infantHome": 263,
+    "toddlerHome": 263,
+    "preschoolHome": 221
+   },
+   "mrsPercentile": {
+    "infantCenter": 15,
+    "toddlerCenter": 33,
+    "preschoolCenter": 25
+   },
+   "baseShare": {
+    "infant": 34,
+    "toddler": 34,
+    "preschool": 34
+   },
+   "market": {
+    "infant": 18486,
+    "toddler": null,
+    "preschool": 16212
+   },
+   "ratios": {
+    "infant": 4,
+    "toddler": 4,
+    "preschool": 9,
+    "preschool4": 10
+   },
+   "ratioNote": "1:4 for 12-18 months; 1:6 for 18-36 months.",
+   "rule": {
+    "name": "218-RICR-10-00-1, Child Care Programs",
+    "url": "https://rules.sos.ri.gov/regulations/Part/218-70-00-1"
+   },
+   "agency": "Rhode Island Department of Children, Youth and Families",
+   "subsidyProgram": "Child Care Assistance Program"
+  },
+  {
+   "code": "SC",
+   "name": "South Carolina",
+   "slug": "south-carolina",
+   "ccdf": {
+    "infantCenter": 235,
+    "toddlerCenter": 205,
+    "preschoolCenter": 191,
+    "infantHome": 215,
+    "toddlerHome": 215,
+    "preschoolHome": 169
+   },
+   "mrsPercentile": {
+    "infantCenter": 68,
+    "toddlerCenter": 78,
+    "preschoolCenter": 99
+   },
+   "baseShare": {
+    "infant": 43,
+    "toddler": 43,
+    "preschool": 43
+   },
+   "market": {
+    "infant": 10474,
+    "toddler": 10308,
+    "preschool": 9691
+   },
+   "ratios": {
+    "infant": 5,
+    "toddler": 6,
+    "preschool": 12,
+    "preschool4": 17
+   },
+   "ratioNote": "",
+   "rule": {
+    "name": "SC Regulation 114-500, Child Care Licensing",
+    "url": "https://www.scstatehouse.gov/coderegs/Chapter%20114.pdf"
+   },
+   "agency": "South Carolina Department of Social Services",
+   "subsidyProgram": "SC Child Care Scholarship"
+  },
+  {
+   "code": "SD",
+   "name": "South Dakota",
+   "slug": "south-dakota",
+   "ccdf": {
+    "infantCenter": 272,
+    "toddlerCenter": 272,
+    "preschoolCenter": 256,
+    "infantHome": 172,
+    "toddlerHome": 172,
+    "preschoolHome": 168
+   },
+   "mrsPercentile": {
+    "infantCenter": 75,
+    "toddlerCenter": 75,
+    "preschoolCenter": 75
+   },
+   "baseShare": {
+    "infant": 100,
+    "toddler": 100,
+    "preschool": 100
+   },
+   "market": {
+    "infant": 8632,
+    "toddler": 8632,
+    "preschool": 8070
+   },
+   "ratios": {
+    "infant": 5,
+    "toddler": 5,
+    "preschool": 10,
+    "preschool4": 10
+   },
+   "ratioNote": "",
+   "rule": {
+    "name": "ARSD 67:42, Child Care Licensing",
+    "url": "https://sdlegislature.gov/Rules/Administrative/67:42:17"
+   },
+   "agency": "South Dakota Department of Social Services",
+   "subsidyProgram": "Child Care Assistance"
+  },
+  {
+   "code": "TN",
+   "name": "Tennessee",
+   "slug": "tennessee",
+   "ccdf": {
+    "infantCenter": 259,
+    "toddlerCenter": 235,
+    "preschoolCenter": 205,
+    "infantHome": 180,
+    "toddlerHome": 175,
+    "preschoolHome": 160
+   },
+   "mrsPercentile": {
+    "infantCenter": 60,
+    "toddlerCenter": 59,
+    "preschoolCenter": 60
+   },
+   "baseShare": {
+    "infant": 0,
+    "toddler": 0,
+    "preschool": 0
+   },
+   "market": {
+    "infant": 13126,
+    "toddler": 12063,
+    "preschool": 10840
+   },
+   "ratios": {
+    "infant": 4,
+    "toddler": 4,
+    "preschool": 9,
+    "preschool4": 13
+   },
+   "ratioNote": "1:4 from birth to 15 months; 1:6 for 15-30 months; 1:7 for 30-36 months.",
+   "rule": {
+    "name": "TN Rule 1240-04-01, Child Care Licensing",
+    "url": "https://publications.tnsosfiles.com/rules/1240/1240-04/1240-04-01.20260208.pdf"
+   },
+   "agency": "Tennessee Department of Human Services",
+   "subsidyProgram": "Child Care Certificate Program"
+  },
+  {
+   "code": "TX",
+   "name": "Texas",
+   "slug": "texas",
+   "ccdf": {
+    "infantCenter": 233,
+    "toddlerCenter": 214,
+    "preschoolCenter": 199,
+    "infantHome": 255,
+    "toddlerHome": 230,
+    "preschoolHome": 205
+   },
+   "mrsPercentile": {
+    "infantCenter": 78,
+    "toddlerCenter": 75,
+    "preschoolCenter": 76
+   },
+   "baseShare": {
+    "infant": 37,
+    "toddler": 44,
+    "preschool": 51
+   },
+   "market": {
+    "infant": 11349,
+    "toddler": 10921,
+    "preschool": 10225
+   },
+   "ratios": {
+    "infant": 4,
+    "toddler": 5,
+    "preschool": 15,
+    "preschool4": 18
+   },
+   "ratioNote": "1:5 for 12-18 months; 1:9 for 18-24 months.",
+   "rule": {
+    "name": "26 TAC Chapter 746, Minimum Standards for Child-Care Centers",
+    "url": "https://www.hhs.texas.gov/sites/default/files/documents/doing-business-with-hhs/provider-portal/protective-services/ccl/min-standards/chapter-746-centers.pdf"
+   },
+   "agency": "Texas Health and Human Services Commission",
+   "subsidyProgram": "Texas Workforce Commission child care subsidy"
+  },
+  {
+   "code": "UT",
+   "name": "Utah",
+   "slug": "utah",
+   "ccdf": {
+    "infantCenter": 286,
+    "toddlerCenter": 286,
+    "preschoolCenter": 203,
+    "infantHome": 198,
+    "toddlerHome": 198,
+    "preschoolHome": 165
+   },
+   "mrsPercentile": {
+    "infantCenter": 60,
+    "toddlerCenter": 60,
+    "preschoolCenter": 60
+   },
+   "baseShare": {
+    "infant": 100,
+    "toddler": 100,
+    "preschool": 100
+   },
+   "market": {
+    "infant": 14160,
+    "toddler": 11328,
+    "preschool": 9876
+   },
+   "ratios": {
+    "infant": 4,
+    "toddler": 4,
+    "preschool": 12,
+    "preschool4": 15
+   },
+   "ratioNote": "1:4 for 12-18 months; 1:5 for 18-24 months.",
+   "rule": {
+    "name": "R381-100, Child Care Center Licensing Rules",
+    "url": "https://dlbc.utah.gov/dlbc-rules/?selection=R381-100"
+   },
+   "agency": "Utah Department of Health and Human Services",
+   "subsidyProgram": "Utah Child Care Assistance"
+  },
+  {
+   "code": "VT",
+   "name": "Vermont",
+   "slug": "vermont",
+   "ccdf": {
+    "infantCenter": 471,
+    "toddlerCenter": 471,
+    "preschoolCenter": 439,
+    "infantHome": 387,
+    "toddlerHome": 364,
+    "preschoolHome": 361
+   },
+   "mrsPercentile": {
+    "infantCenter": 93,
+    "toddlerCenter": 92,
+    "preschoolCenter": 95
+   },
+   "baseShare": {
+    "infant": 100,
+    "toddler": 100,
+    "preschool": 100
+   },
+   "market": {
+    "infant": 18710,
+    "toddler": 17988,
+    "preschool": 15877
+   },
+   "ratios": {
+    "infant": 4,
+    "toddler": 4,
+    "preschool": 6,
+    "preschool4": 10
+   },
+   "ratioNote": "1:4 for 24-30 months; 1:5 for 30-36 months; 1:6 for 36-42 months.",
+   "rule": {
+    "name": "Child Care Licensing Regulations, Center-Based Programs",
+    "url": "https://outside.vermont.gov/dept/DCF/Shared%20Documents/CDD/Licensing/CC-CenterBased-Regs.pdf"
+   },
+   "agency": "Vermont Department for Children and Families",
+   "subsidyProgram": "Child Care Financial Assistance"
+  },
+  {
+   "code": "VA",
+   "name": "Virginia",
+   "slug": "virginia",
+   "ccdf": {
+    "infantCenter": 470,
+    "toddlerCenter": 405,
+    "preschoolCenter": 350,
+    "infantHome": 405,
+    "toddlerHome": 405,
+    "preschoolHome": 405
+   },
+   "mrsPercentile": {
+    "infantCenter": 75,
+    "toddlerCenter": 75,
+    "preschoolCenter": 75
+   },
+   "baseShare": {
+    "infant": 100,
+    "toddler": 100,
+    "preschool": 100
+   },
+   "market": {
+    "infant": 16796,
+    "toddler": 15964,
+    "preschool": 13884
+   },
+   "ratios": {
+    "infant": 4,
+    "toddler": 4,
+    "preschool": 10,
+    "preschool4": 10
+   },
+   "ratioNote": "1:4 from birth to 16 months; 1:5 for 16-24 months.",
+   "rule": {
+    "name": "8VAC20-780, Standards for Licensed Child Day Centers",
+    "url": "https://law.lis.virginia.gov/admincodefull/title8/agency20/chapter780/"
+   },
+   "agency": "Virginia Department of Social Services",
+   "subsidyProgram": "Child Care Subsidy Program"
+  },
+  {
+   "code": "WA",
+   "name": "Washington",
+   "slug": "washington",
+   "ccdf": {
+    "infantCenter": 575,
+    "toddlerCenter": 514,
+    "preschoolCenter": 433,
+    "infantHome": 414,
+    "toddlerHome": 379,
+    "preschoolHome": 349
+   },
+   "mrsPercentile": {
+    "infantCenter": 50,
+    "toddlerCenter": 50,
+    "preschoolCenter": 45
+   },
+   "baseShare": {
+    "infant": 0,
+    "toddler": 0,
+    "preschool": 0
+   },
+   "market": {
+    "infant": 21348,
+    "toddler": 19236,
+    "preschool": 16908
+   },
+   "ratios": {
+    "infant": 4,
+    "toddler": 7,
+    "preschool": 10,
+    "preschool4": 10
+   },
+   "ratioNote": "",
+   "rule": {
+    "name": "WAC 110-300, Foundational Quality Standards",
+    "url": "https://app.leg.wa.gov/WAC/default.aspx?cite=110-300-0356"
+   },
+   "agency": "Washington Department of Children, Youth and Families",
+   "subsidyProgram": "Working Connections Child Care"
+  },
+  {
+   "code": "WV",
+   "name": "West Virginia",
+   "slug": "west-virginia",
+   "ccdf": {
+    "infantCenter": 195,
+    "toddlerCenter": 195,
+    "preschoolCenter": 175,
+    "infantHome": 150,
+    "toddlerHome": 150,
+    "preschoolHome": 145
+   },
+   "mrsPercentile": {
+    "infantCenter": 75,
+    "toddlerCenter": 75,
+    "preschoolCenter": 75
+   },
+   "baseShare": {
+    "infant": 100,
+    "toddler": 100,
+    "preschool": 100
+   },
+   "market": {
+    "infant": 10439,
+    "toddler": 9903,
+    "preschool": 9368
+   },
+   "ratios": {
+    "infant": 4,
+    "toddler": 4,
+    "preschool": 10,
+    "preschool4": 12
+   },
+   "ratioNote": "1:4 for 13-25 months; 1:8 for 25-36 months.",
+   "rule": {
+    "name": "78 CSR 1, Child Care Center Licensing",
+    "url": "https://bfa.wv.gov/media/6851/download?inline"
+   },
+   "agency": "West Virginia Department of Human Services",
+   "subsidyProgram": "Child Care Assistance Program"
+  },
+  {
+   "code": "WI",
+   "name": "Wisconsin",
+   "slug": "wisconsin",
+   "ccdf": {
+    "infantCenter": 343,
+    "toddlerCenter": 300,
+    "preschoolCenter": 275,
+    "infantHome": 275,
+    "toddlerHome": 250,
+    "preschoolHome": 239
+   },
+   "mrsPercentile": {
+    "infantCenter": 45,
+    "toddlerCenter": 34,
+    "preschoolCenter": 51
+   },
+   "baseShare": {
+    "infant": 75,
+    "toddler": 74,
+    "preschool": 79
+   },
+   "market": {
+    "infant": 17963,
+    "toddler": 18239,
+    "preschool": 15039
+   },
+   "ratios": {
+    "infant": 4,
+    "toddler": 4,
+    "preschool": 10,
+    "preschool4": 13
+   },
+   "ratioNote": "1:6 for 24-30 months; 1:8 for 30-36 months.",
+   "rule": {
+    "name": "DCF 251, Licensing Rules for Group Child Care Centers",
+    "url": "https://docs.legis.wisconsin.gov/code/admin_code/dcf/201_252/251.pdf"
+   },
+   "agency": "Wisconsin Department of Children and Families",
+   "subsidyProgram": "Wisconsin Shares"
+  },
+  {
+   "code": "WY",
+   "name": "Wyoming",
+   "slug": "wyoming",
+   "ccdf": {
+    "infantCenter": 182,
+    "toddlerCenter": 172,
+    "preschoolCenter": 157,
+    "infantHome": 158,
+    "toddlerHome": 150,
+    "preschoolHome": 147
+   },
+   "mrsPercentile": {
+    "infantCenter": 50,
+    "toddlerCenter": 51,
+    "preschoolCenter": 50
+   },
+   "baseShare": {
+    "infant": 100,
+    "toddler": 100,
+    "preschool": 100
+   },
+   "market": {
+    "infant": 12784,
+    "toddler": 11897,
+    "preschool": 11229
+   },
+   "ratios": {
+    "infant": 4,
+    "toddler": 5,
+    "preschool": 12,
+    "preschool4": 12
+   },
+   "ratioNote": "",
+   "rule": {
+    "name": "Child Care Licensing Rules, Chapter 5",
+    "url": "https://dfs.wyo.gov/providers/child-care-2/licensing-rules/"
+   },
+   "agency": "Wyoming Department of Family Services",
+   "subsidyProgram": "Wyoming Child Care Subsidy"
+  }
+ ]
+}

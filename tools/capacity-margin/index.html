@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Center Capacity and Enrollment Margin Calculator | ChildcareRateMath</title>
+<meta name="description" content="Simulate profit from 60% to 100% enrollment, find the break-even number of children, and see what each empty place costs.">
+<link rel="canonical" href="https://saemi8007-ux.github.io/childcareratemath/tools/capacity-margin/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="google-site-verification" content="rcsc1Dm1hxIxEUH7KFApUZJISnd6S4Vw_Q6hxs1cPDo">
+<meta name="theme-color" content="#fbfaf5">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ChildcareRateMath">
+<meta property="og:title" content="Center Capacity and Enrollment Margin Calculator | ChildcareRateMath">
+<meta property="og:description" content="Simulate profit from 60% to 100% enrollment, find the break-even number of children, and see what each empty place costs.">
+<meta property="og:url" content="https://saemi8007-ux.github.io/childcareratemath/tools/capacity-margin/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Center Capacity and Enrollment Margin Calculator | ChildcareRateMath">
+<meta name="twitter:description" content="Simulate profit from 60% to 100% enrollment, find the break-even number of children, and see what each empty place costs.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22%23155c5b%22/%3E%3Crect%20x%3D%227%22%20y%3D%2216%22%20width%3D%225%22%20height%3D%229%22%20rx%3D%221.5%22%20fill%3D%22%23fdf3d9%22/%3E%3Crect%20x%3D%2213.5%22%20y%3D%2211%22%20width%3D%225%22%20height%3D%2214%22%20rx%3D%221.5%22%20fill%3D%22%23fdf3d9%22/%3E%3Crect%20x%3D%2220%22%20y%3D%227%22%20width%3D%225%22%20height%3D%2218%22%20rx%3D%221.5%22%20fill%3D%22%23fdf3d9%22/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../assets/css/styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "ChildcareRateMath", "url": "https://saemi8007-ux.github.io/childcareratemath/"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Center Capacity and Enrollment Margin Calculator", "url": "https://saemi8007-ux.github.io/childcareratemath/tools/capacity-margin/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Simulate profit from 60% to 100% enrollment, find the break-even number of children, and see what each empty place costs.", "isAccessibleForFree": true}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Should I use licensed capacity or usable capacity?", "acceptedAnswer": {"@type": "Answer", "text": "Usable. A room licensed for 20 that holds 16 cots, or a capacity set by parking rather than classrooms, will never fill. Use the number of places you can actually sell."}}, {"@type": "Question", "name": "Why does the model treat staff as a step?", "acceptedAnswer": {"@type": "Answer", "text": "Because a teacher cannot be hired at 30% of a salary. The step is what makes small enrollment changes so violent to margin, and it is the single most common reason a center's budget misses."}}, {"@type": "Question", "name": "How do I get a blended ratio?", "acceptedAnswer": {"@type": "Answer", "text": "Divide total enrolled children by the number of teaching staff on the floor at your busiest hour. For a center with infants, toddlers and preschoolers, expect something between 1:6 and 1:9."}}, {"@type": "Question", "name": "What if I am full and still losing money?", "acceptedAnswer": {"@type": "Answer", "text": "Then the problem is price or cost per place, not enrollment. Move to the tuition calculator, or check the subsidy mix: a full center with 60% subsidy places can lose money at 100% enrollment."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://saemi8007-ux.github.io/childcareratemath/"}, {"@type": "ListItem", "position": 2, "name": "Calculators", "item": "https://saemi8007-ux.github.io/childcareratemath/tools/"}, {"@type": "ListItem", "position": 3, "name": "Capacity and margin"}]}</script>
+</head>
+<body class="">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="../../">
+      <span class="brand__mark"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect x="6" y="17" width="5" height="9" rx="1.5" fill="currentColor"/><rect x="13.5" y="12" width="5" height="14" rx="1.5" fill="currentColor"/><rect x="21" y="7" width="5" height="19" rx="1.5" fill="currentColor"/></svg></span>
+      <span>ChildcareRateMath<small>subsidy · ratio · tuition math</small></span>
+    </a>
+    <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" data-nav aria-label="Main">
+      <a href="../../tools/" aria-current="page">Calculators</a><a href="../../states/">States</a><a href="../../guides/">Guides</a><a href="../../methodology/">Method</a><a href="../../about/">About</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap"><nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="../../">Home</a></li><li><a href="../../tools/">Calculators</a></li><li aria-current="page">Capacity and margin</li></ol></nav></div>
+<noscript><div class="wrap"><div class="callout callout--accent"><h3>JavaScript is off in this browser</h3><p>The four calculators need JavaScript to run. The state rate pages, guides and methodology work without it, and every figure in the calculators has a worked example on those pages.</p></div></div></noscript>
+<div class="wrap">
+
+    <div class="page-head">
+      <p class="hero__eyebrow">Calculator</p>
+      <h1>Capacity and enrollment margin</h1>
+      <p class="page-head__lede">Profit at every enrollment level from 60% to 100%, the number of children needed to break even, and why the difference between 80% and 85% full is larger than it looks.</p>
+      <p class="updated">Data updated 2026-11-27</p>
+    </div>
+    <div class="calc-layout">
+      
+      <div class="panel">
+        <div class="panel__head"><h2>Center model</h2><p>Start with capacity, tuition and fixed cost; the staffing inputs turn them into a margin curve.</p></div>
+        
+      <form class="calc" data-calculator="capacity">
+        <div class="calc__group">
+          <span class="calc__legend">The center</span>
+          
+      <div class="field">
+        <label class="field__label" for="state-select">State<span>Loads the state's CCDF rate, market price and ratio</span></label>
+        <div class="input-wrap">
+          <select id="state-select" data-role="state" data-field="state" data-default-state="US"><option value="US" selected>U.S. median (all states)</option><option value="AL">Alabama</option><option value="AK">Alaska</option><option value="AZ">Arizona</option><option value="AR">Arkansas</option><option value="CA">California</option><option value="CO">Colorado</option><option value="CT">Connecticut</option><option value="DE">Delaware</option><option value="DC">District of Columbia</option><option value="FL">Florida</option><option value="GA">Georgia</option><option value="HI">Hawaii</option><option value="ID">Idaho</option><option value="IL">Illinois</option><option value="IN">Indiana</option><option value="IA">Iowa</option><option value="KS">Kansas</option><option value="KY">Kentucky</option><option value="LA">Louisiana</option><option value="ME">Maine</option><option value="MD">Maryland</option><option value="MA">Massachusetts</option><option value="MI">Michigan</option><option value="MN">Minnesota</option><option value="MS">Mississippi</option><option value="MO">Missouri</option><option value="MT">Montana</option><option value="NE">Nebraska</option><option value="NV">Nevada</option><option value="NH">New Hampshire</option><option value="NJ">New Jersey</option><option value="NM">New Mexico</option><option value="NY">New York</option><option value="NC">North Carolina</option><option value="ND">North Dakota</option><option value="OH">Ohio</option><option value="OK">Oklahoma</option><option value="OR">Oregon</option><option value="PA">Pennsylvania</option><option value="RI">Rhode Island</option><option value="SC">South Carolina</option><option value="SD">South Dakota</option><option value="TN">Tennessee</option><option value="TX">Texas</option><option value="UT">Utah</option><option value="VT">Vermont</option><option value="VA">Virginia</option><option value="WA">Washington</option><option value="WV">West Virginia</option><option value="WI">Wisconsin</option><option value="WY">Wyoming</option></select>
+        </div>
+      </div>
+      <p class="state-note" data-role="state-note">Choose a state to load its CCDF base payment rate, the average market price of care and its staff-to-child ratios. Every field stays editable, so you can use your own contract rates.</p>
+          
+      <div class="field">
+        <label class="field__label" for="f-age">Age group<span>Sets the ratio and the CCDF rate band</span></label>
+        <div class="input-wrap">
+          <select id="f-age" data-field="age"><option value="infant">Infant (0-12 months)</option><option value="toddler">Toddler (12-24 months)</option><option value="preschool" selected>Preschool (3-year-olds)</option></select>
+        </div>
+      </div>
+          <div class="field-row">
+            
+      <div class="field">
+        <label class="field__label" for="f-capacity">Licensed capacity</label>
+        <div class="input-wrap">
+          <input type="number" id="f-capacity" data-field="capacity" value="60"
+                 step="1" min="0" inputmode="decimal" >
+          <span class="unit">children</span>
+        </div>
+      </div>
+            
+      <div class="field">
+        <label class="field__label" for="f-current">Enrollment today</label>
+        <div class="input-wrap">
+          <input type="number" id="f-current" data-field="current" value="85"
+                 step="1" min="0" inputmode="decimal" >
+          <span class="unit">%</span>
+        </div>
+      </div>
+          </div>
+        </div>
+        <div class="calc__group">
+          <span class="calc__legend">Revenue per child</span>
+          <div class="field-row">
+            
+      <div class="field">
+        <label class="field__label" for="f-tuitionMonth">Monthly tuition</label>
+        <div class="input-wrap">
+          <input type="number" id="f-tuitionMonth" data-field="tuitionMonth" value="1000"
+                 step="1" min="0" inputmode="decimal" >
+          <span class="unit">$</span>
+        </div>
+      </div>
+            
+      <div class="field">
+        <label class="field__label" for="f-variableMonth">Variable cost<span>Food, supplies, fees</span></label>
+        <div class="input-wrap">
+          <input type="number" id="f-variableMonth" data-field="variableMonth" value="170"
+                 step="1" min="0" inputmode="decimal" >
+          <span class="unit">$/month</span>
+        </div>
+      </div>
+          </div>
+          
+      <div class="field">
+        <label class="field__label" for="f-fixedMonth">Fixed cost per month<span>Rent, insurance, admin, utilities</span></label>
+        <div class="input-wrap">
+          <input type="number" id="f-fixedMonth" data-field="fixedMonth" value="18000"
+                 step="1" min="0" inputmode="decimal" >
+          <span class="unit">$</span>
+        </div>
+      </div>
+        </div>
+        <div class="calc__group">
+          <span class="calc__legend">Staffing</span>
+          <div class="field-row">
+            
+      <div class="field">
+        <label class="field__label" for="f-ratio">Blended ratio</label>
+        <div class="input-wrap">
+          <input type="number" id="f-ratio" data-field="ratio" value="8"
+                 step="1" min="0" inputmode="decimal" >
+          <span class="unit">children</span>
+        </div>
+      </div>
+            
+      <div class="field">
+        <label class="field__label" for="f-wage">Average wage</label>
+        <div class="input-wrap">
+          <input type="number" id="f-wage" data-field="wage" value="16.82"
+                 step="1" min="0" inputmode="decimal" >
+          <span class="unit">$/hour</span>
+        </div>
+      </div>
+          </div>
+          <div class="field-row">
+            
+      <div class="field">
+        <label class="field__label" for="f-burden">Payroll burden</label>
+        <div class="input-wrap">
+          <input type="number" id="f-burden" data-field="burden" value="20"
+                 step="1" min="0" inputmode="decimal" >
+          <span class="unit">%</span>
+        </div>
+      </div>
+            
+      <div class="field">
+        <label class="field__label" for="f-support">Non-teaching staff</label>
+        <div class="input-wrap">
+          <input type="number" id="f-support" data-field="support" value="15"
+                 step="1" min="0" inputmode="decimal" >
+          <span class="unit">%</span>
+        </div>
+      </div>
+          </div>
+          <div class="field-row">
+            
+      <div class="field">
+        <label class="field__label" for="f-hours">Paid hours per teacher<span>A shift, not hours open</span></label>
+        <div class="input-wrap">
+          <input type="number" id="f-hours" data-field="hours" value="8"
+                 step="1" min="0" inputmode="decimal" >
+          <span class="unit">hours/day</span>
+        </div>
+      </div>
+            
+      <div class="field">
+        <label class="field__label" for="f-days">Days a week</label>
+        <div class="input-wrap">
+          <input type="number" id="f-days" data-field="days" value="5"
+                 step="1" min="0" inputmode="decimal" >
+          <span class="unit">days</span>
+        </div>
+      </div>
+          </div>
+          
+      <div class="field">
+        <label class="field__label" for="f-weeks">Paid weeks</label>
+        <div class="input-wrap">
+          <input type="number" id="f-weeks" data-field="weeks" value="52"
+                 step="1" min="0" inputmode="decimal" >
+          <span class="unit">weeks</span>
+        </div>
+      </div>
+        </div>
+        
+        <div class="calc__actions">
+          <button type="reset" class="btn btn--ghost btn--small">Reset</button>
+          <button type="button" class="btn btn--ghost btn--small" data-print>Print this page</button>
+        </div>
+      </form>
+      </div>
+      <div class="results" data-results="capacity"></div>
+    </div>
+    <section class="section">
+      <div class="prose">
+        <h2>Break-even enrollment is a range, not a point</h2>
+        <p>Most centers know their monthly revenue and their monthly payroll. Fewer know the number of children at which the two meet, because staffing steps. Hire one more teacher and the break-even point jumps: a 60-place center at 1:8 needs eight teachers at 58 children and nine at 59, so the 59th child can cost more than it brings in for a month.</p>
+        <p>The model here hires staff in whole teachers at your blended ratio, then tests every enrollment level from zero to capacity to find the smallest one that covers fixed cost, variable cost and payroll. That is the number to watch: if you are at 82% and break-even is 86%, every empty place is a loss you already booked.</p>
+        <div class="formula"><span>Profit = children × (tuition − variable cost) − staff − fixed cost</span></div>
+        <h2>The three numbers that move it</h2>
+        <ul class="checklist">
+          <li><strong>Contribution per child.</strong> Tuition minus the cost that only exists because that child is there (food, supplies, consumables, sometimes a subsidy billing fee). Every child above break-even adds this much.</li>
+          <li><strong>Fixed cost per place.</strong> Monthly fixed cost divided by licensed capacity. At $18,000 and 60 places, an empty place costs $300 a month whether or not a child ever arrives.</li>
+          <li><strong>Staffing steps.</strong> Each additional teacher adds a full salary plus burden. The break-even table marks the first row that clears fixed and staff cost, not the row where the curve looks flattest.</li>
+        </ul>
+        <div class="callout callout--teal"><h3>Waitlist versus discount</h3><p>If break-even is close, a small tuition increase usually beats filling the last places with a discount. Ten places at 10% off cost more than the staff step they trigger, and they set a price your current families will ask for at renewal.</p></div>
+        <h2>Questions</h2>
+        <div class="faq"><details><summary>Should I use licensed capacity or usable capacity?</summary><div>Usable. A room licensed for 20 that holds 16 cots, or a capacity set by parking rather than classrooms, will never fill. Use the number of places you can actually sell.</div></details><details><summary>Why does the model treat staff as a step?</summary><div>Because a teacher cannot be hired at 30% of a salary. The step is what makes small enrollment changes so violent to margin, and it is the single most common reason a center's budget misses.</div></details><details><summary>How do I get a blended ratio?</summary><div>Divide total enrolled children by the number of teaching staff on the floor at your busiest hour. For a center with infants, toddlers and preschoolers, expect something between 1:6 and 1:9.</div></details><details><summary>What if I am full and still losing money?</summary><div>Then the problem is price or cost per place, not enrollment. Move to the tuition calculator, or check the subsidy mix: a full center with 60% subsidy places can lose money at 100% enrollment.</div></details></div>
+      </div>
+    </section>
+    
+      <!-- AdSense slot (in-article). Set adsense.enabled=true in site.config.json to activate.
+           Keep 32px of space above and below so a unit never touches a button or a table. -->
+      <div class="ad-slot" data-ad-slot="in-article" aria-hidden="true"></div>
+    <section class="section section--tight">
+      <h2 class="subhead">Keep going</h2>
+      <ul class="inline-list"><li><a href="../../tools/tuition-rate-setting/">Private pay rate setting</a></li><li><a href="../../tools/subsidy-vs-tuition/">Subsidy vs private tuition</a></li><li><a href="../../guides/cost-per-child-model/">Building a per-child cost model</a></li></ul>
+    </section>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="brand" href="../../" style="margin-bottom: 10px;">
+        <span class="brand__mark"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect x="6" y="17" width="5" height="9" rx="1.5" fill="currentColor"/><rect x="13.5" y="12" width="5" height="14" rx="1.5" fill="currentColor"/><rect x="21" y="7" width="5" height="19" rx="1.5" fill="currentColor"/></svg></span>
+        <span>ChildcareRateMath</span>
+      </a>
+      <p class="footer-about">Subsidy, ratio and tuition calculators for U.S. child care centers, built on federal CCDF payment rates, state licensing rules, national price data and BLS wages. No accounts, no stored data, no sponsored rankings.</p>
+    </div>
+    <div>
+      <h3>Calculators</h3>
+      <ul><li><a href="../../tools/subsidy-vs-tuition/">Subsidy vs private tuition</a></li><li><a href="../../tools/ratio-payroll/">Ratio and payroll</a></li><li><a href="../../tools/capacity-margin/">Capacity and margin</a></li><li><a href="../../tools/tuition-rate-setting/">Tuition rate setting</a></li></ul>
+    </div>
+    <div>
+      <h3>Data</h3>
+      <ul>
+        <li><a href="../../states/">Rates by state</a></li>
+        <li><a href="../../methodology/">Method and sources</a></li>
+        <li><a href="../../guides/">Guides</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Site</h3>
+      <ul>
+        <li><a href="../../about/">About</a></li>
+        <li><a href="../../contact/">Contact</a></li>
+        <li><a href="../../privacy/">Privacy policy</a></li>
+        <li><a href="../../terms/">Terms of use</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>&copy; 2026 ChildcareRateMath. Estimates, not advice.</span>
+    <span>Data updated 2026-11-27 · Rates: ACF · Prices: Child Care Aware · Ratios: state rules</span>
+  </div>
+</footer>
+<script type="module" src="../../assets/js/app.js"></script>
+</body>
+</html>

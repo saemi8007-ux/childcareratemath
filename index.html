@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ChildcareRateMath — subsidy, ratio and tuition calculators for child care centers</title>
+<meta name="description" content="Model the margin on a U.S. child care room: CCDF subsidy rates, market tuition, staff-to-child ratios and payroll in four free calculators.">
+<link rel="canonical" href="https://saemi8007-ux.github.io/childcareratemath/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="google-site-verification" content="rcsc1Dm1hxIxEUH7KFApUZJISnd6S4Vw_Q6hxs1cPDo">
+<meta name="theme-color" content="#fbfaf5">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ChildcareRateMath">
+<meta property="og:title" content="ChildcareRateMath — subsidy, ratio and tuition calculators for child care centers">
+<meta property="og:description" content="Model the margin on a U.S. child care room: CCDF subsidy rates, market tuition, staff-to-child ratios and payroll in four free calculators.">
+<meta property="og:url" content="https://saemi8007-ux.github.io/childcareratemath/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="ChildcareRateMath — subsidy, ratio and tuition calculators for child care centers">
+<meta name="twitter:description" content="Model the margin on a U.S. child care room: CCDF subsidy rates, market tuition, staff-to-child ratios and payroll in four free calculators.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22%23155c5b%22/%3E%3Crect%20x%3D%227%22%20y%3D%2216%22%20width%3D%225%22%20height%3D%229%22%20rx%3D%221.5%22%20fill%3D%22%23fdf3d9%22/%3E%3Crect%20x%3D%2213.5%22%20y%3D%2211%22%20width%3D%225%22%20height%3D%2214%22%20rx%3D%221.5%22%20fill%3D%22%23fdf3d9%22/%3E%3Crect%20x%3D%2220%22%20y%3D%227%22%20width%3D%225%22%20height%3D%2218%22%20rx%3D%221.5%22%20fill%3D%22%23fdf3d9%22/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./assets/css/styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "ChildcareRateMath", "url": "https://saemi8007-ux.github.io/childcareratemath/"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where does the subsidy rate come from?", "acceptedAnswer": {"@type": "Answer", "text": "The federal Office of Child Care publishes CCDF provider payment rates by state, built from the CCDF plans states submitted for FY 2025-2027. Each state page links to that table and to the state's licensing rule."}}, {"@type": "Question", "name": "Why is the market price from 2024?", "acceptedAnswer": {"@type": "Answer", "text": "Child Care Aware of America's survey is the only source of comparable average prices for every state. Prices are annual, so treat them as a level rather than a current quote."}}, {"@type": "Question", "name": "Do the calculators store my numbers?", "acceptedAnswer": {"@type": "Answer", "text": "No. They run in your browser and are gone when you close the tab. Nothing is sent to a server, and there is no account."}}, {"@type": "Question", "name": "Can I use this for a center I am buying?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, as a first-pass model. Replace every default with the target's own rate letter, wage scale, rent and enrolment before you rely on it."}}]}</script>
+</head>
+<body class="">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="./">
+      <span class="brand__mark"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect x="6" y="17" width="5" height="9" rx="1.5" fill="currentColor"/><rect x="13.5" y="12" width="5" height="14" rx="1.5" fill="currentColor"/><rect x="21" y="7" width="5" height="19" rx="1.5" fill="currentColor"/></svg></span>
+      <span>ChildcareRateMath<small>subsidy · ratio · tuition math</small></span>
+    </a>
+    <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" data-nav aria-label="Main">
+      <a href="./tools/" aria-current="page">Calculators</a><a href="./states/">States</a><a href="./guides/">Guides</a><a href="./methodology/">Method</a><a href="./about/">About</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<noscript><div class="wrap"><div class="callout callout--accent"><h3>JavaScript is off in this browser</h3><p>The four calculators need JavaScript to run. The state rate pages, guides and methodology work without it, and every figure in the calculators has a worked example on those pages.</p></div></div></noscript>
+<div class="wrap">
+
+    <section class="hero hero--split">
+      <div>
+        <p class="hero__eyebrow">ChildcareRateMath — U.S. child care center economics</p>
+        <h1>What a child care place really pays</h1>
+        <p class="hero__lede">Your state's CCDF rate, the price private families pay and the ratio your licence requires are published in three places that never meet. Put them together and you get the only number that decides whether a room works: the margin.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="./tools/subsidy-vs-tuition/">Subsidy vs tuition break-even</a>
+          <a class="btn btn--ghost" href="./states/">Rates by state</a>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <h2>The number nobody publishes</h2>
+        <p class="hero-card__big">$14.68<span style="font-size:0.5em;font-weight:600;color:var(--muted)"> / hour</span></p>
+        <p class="hero-card__sub">The wage the median infant CCDF rate supports at a 1:4 ratio — $2.14 below the median childcare wage.</p>
+        <hr>
+        <dl>
+          <dt>Median infant CCDF rate</dt><dd>$317 / week</dd>
+          <dt>Children per teacher</dt><dd>1:4</dd>
+          <dt>Payroll share assumed</dt><dd>60% of revenue</dd>
+          <dt>Median childcare wage, May 2025</dt><dd>$16.82 / hour</dd>
+        </dl>
+      </aside>
+    </section>
+    <div class="stat-strip">
+      <div><strong>$317</strong><span>Median infant CCDF rate / week</span></div>
+      <div><strong>$14,995</strong><span>Median infant market price / year</span></div>
+      <div><strong>1:4</strong><span>Median infant ratio</span></div>
+      <div><strong>$16.82</strong><span>Median childcare wage / hour</span></div>
+    </div>
+    <section class="section">
+      <div class="section__head">
+        <h2>Four calculators</h2>
+        <a class="section__more" href="./tools/">All calculators →</a>
+      </div>
+      <div class="card-grid card-grid--four">
+        <a class="tool-card" href="./tools/subsidy-vs-tuition/">
+          <span class="tool-card__kicker">Calculator 01</span>
+          <h3>Subsidy vs private tuition</h3>
+          <p>Compare what CCDF subsidy payments and private tuition each bring into one classroom, and find the subsidy mix where the room breaks even.</p>
+          <span class="tool-card__more">Open the calculator →</span>
+        </a>
+        <a class="tool-card" href="./tools/ratio-payroll/">
+          <span class="tool-card__kicker">Calculator 02</span>
+          <h3>Ratio and payroll</h3>
+          <p>Staff a classroom to your state&#x27;s infant, toddler or preschool ratio, then see the annual payroll and the hourly wage that rate can support.</p>
+          <span class="tool-card__more">Open the calculator →</span>
+        </a>
+        <a class="tool-card" href="./tools/capacity-margin/">
+          <span class="tool-card__kicker">Calculator 03</span>
+          <h3>Capacity and margin</h3>
+          <p>Simulate profit from 60% to 100% enrollment, find the break-even number of children, and see what each empty place costs.</p>
+          <span class="tool-card__more">Open the calculator →</span>
+        </a>
+        <a class="tool-card" href="./tools/tuition-rate-setting/">
+          <span class="tool-card__kicker">Calculator 04</span>
+          <h3>Tuition rate setting</h3>
+          <p>Turn the cost of one child care place into weekly, monthly and annual tuition for a 10% to 20% margin, checked against state prices.</p>
+          <span class="tool-card__more">Open the calculator →</span>
+        </a></div>
+    </section>
+    <section class="section">
+      <div class="prose">
+        <h2>The gap in one table</h2>
+        <p>These are medians across the 50 states and DC. They hide a lot — the infant CCDF rate ranges from $167 a week in Mississippi to $575 in Washington — but they show the shape of the problem: the state pays less than the market charges, and the younger the child, the wider the gap.</p>
+        <div class="table-wrap"><table class="data-table"><thead><tr><th scope="col">Age group</th><th scope="col">Median CCDF rate</th><th scope="col">Median market price</th><th scope="col">State pays</th><th scope="col">Ratio</th></tr></thead><tbody><tr><th scope="row">Infant (0-12 months)</th><td>$317 / week</td><td>$288.37 / week</td><td>110%</td><td>1:4</td></tr><tr><th scope="row">Toddler (12-24 months)</th><td>$286 / week</td><td>$247.75 / week</td><td>116%</td><td>1:5</td></tr><tr><th scope="row">Preschool (3-year-olds)</th><td>$234 / week</td><td>$230.75 / week</td><td>102%</td><td>1:10</td></tr></tbody></table></div><p class="table-note">CCDF: full-time weekly base payment rate, licensed center care, FY 2025-2027 state plans. Market: Child Care Aware 2024 average annual price ÷ 52. Ratio: state licensing rule.</p>
+        <p>Multiply the rate by the ratio and you get the revenue one teacher generates. At the median infant rate and a 1:4 ratio, that is $1,268 a week — $29.35 per paid hour. A 60% payroll share leaves $14.68 an hour after a 20% burden, against a $16.82 median wage.</p>
+      </div>
+    </section>
+    <section class="section section--tight">
+      <h2 class="subhead">Start from your state</h2>
+      <ul class="state-nav"><li><a href="./states/alabama/">AL</a></li><li><a href="./states/alaska/">AK</a></li><li><a href="./states/arizona/">AZ</a></li><li><a href="./states/arkansas/">AR</a></li><li><a href="./states/california/">CA</a></li><li><a href="./states/colorado/">CO</a></li><li><a href="./states/connecticut/">CT</a></li><li><a href="./states/delaware/">DE</a></li><li><a href="./states/district-of-columbia/">DC</a></li><li><a href="./states/florida/">FL</a></li><li><a href="./states/georgia/">GA</a></li><li><a href="./states/hawaii/">HI</a></li><li><a href="./states/idaho/">ID</a></li><li><a href="./states/illinois/">IL</a></li><li><a href="./states/indiana/">IN</a></li><li><a href="./states/iowa/">IA</a></li><li><a href="./states/kansas/">KS</a></li><li><a href="./states/kentucky/">KY</a></li><li><a href="./states/louisiana/">LA</a></li><li><a href="./states/maine/">ME</a></li><li><a href="./states/maryland/">MD</a></li><li><a href="./states/massachusetts/">MA</a></li><li><a href="./states/michigan/">MI</a></li><li><a href="./states/minnesota/">MN</a></li><li><a href="./states/mississippi/">MS</a></li><li><a href="./states/missouri/">MO</a></li><li><a href="./states/montana/">MT</a></li><li><a href="./states/nebraska/">NE</a></li><li><a href="./states/nevada/">NV</a></li><li><a href="./states/new-hampshire/">NH</a></li><li><a href="./states/new-jersey/">NJ</a></li><li><a href="./states/new-mexico/">NM</a></li><li><a href="./states/new-york/">NY</a></li><li><a href="./states/north-carolina/">NC</a></li><li><a href="./states/north-dakota/">ND</a></li><li><a href="./states/ohio/">OH</a></li><li><a href="./states/oklahoma/">OK</a></li><li><a href="./states/oregon/">OR</a></li><li><a href="./states/pennsylvania/">PA</a></li><li><a href="./states/rhode-island/">RI</a></li><li><a href="./states/south-carolina/">SC</a></li><li><a href="./states/south-dakota/">SD</a></li><li><a href="./states/tennessee/">TN</a></li><li><a href="./states/texas/">TX</a></li><li><a href="./states/utah/">UT</a></li><li><a href="./states/vermont/">VT</a></li><li><a href="./states/virginia/">VA</a></li><li><a href="./states/washington/">WA</a></li><li><a href="./states/west-virginia/">WV</a></li><li><a href="./states/wisconsin/">WI</a></li><li><a href="./states/wyoming/">WY</a></li></ul>
+    </section>
+    <section class="section">
+      <div class="section__head">
+        <h2>Guides</h2>
+        <a class="section__more" href="./guides/">All guides →</a>
+      </div>
+      <div class="card-grid"><a class="tool-card" href="./guides/how-ccdf-payment-rates-are-set/"><span class="tool-card__kicker">Guide</span><h3>How CCDF child care payment rates are set</h3><p>Market rate surveys, the 50% equal-access benchmark, base rates versus add-ons, and how to read the federal CCDF payment rate table.</p><span class="tool-card__more">Read →</span></a><a class="tool-card" href="./guides/reading-ratio-rules/"><span class="tool-card__kicker">Guide</span><h3>Reading your state&#x27;s staff-to-child ratio rule</h3><p>How ratio, group size and age bands differ, where states split the infant and toddler years, and what each ratio costs per child.</p><span class="tool-card__more">Read →</span></a><a class="tool-card" href="./guides/why-subsidy-slots-lose-money/"><span class="tool-card__kicker">Guide</span><h3>Why subsidised child care places can lose money</h3><p>Rate times ratio shows the wage a subsidy contract can support. Nine states compared, plus the four ways the discount hides.</p><span class="tool-card__more">Read →</span></a></div>
+    </section>
+    <section class="section">
+      <div class="prose">
+        <h2>What this site is for</h2>
+        <p>ChildcareRateMath is built for the person who signs the subsidy contract and sets the tuition: an owner, a director, a finance manager at a small group. It is not a consumer price finder and not a licensing database. Every calculator runs in your browser, keeps nothing, and asks for no account.</p>
+        <div class="lede-grid">
+          <div class="card"><h3>Public data only</h3><p>CCDF payment rates from the Office of Child Care, market prices from Child Care Aware of America, ratios from state licensing rules, wages from the Bureau of Labor Statistics. Each figure is dated and linked.</p></div>
+          <div class="card"><h3>Estimates, not advice</h3><p>Every output is arithmetic on the numbers you enter. It is not accounting, tax or legal advice, and it cannot know your contract's add-ons.</p></div>
+          <div class="card"><h3>No accounts, no tracking pixels</h3><p>Calculations stay in the browser. Nothing is stored on a server. Advertising, when it runs, is Google AdSense with the cookie notice described in the privacy policy.</p></div>
+        </div>
+        <h2>Questions</h2>
+        <div class="faq"><details><summary>Where does the subsidy rate come from?</summary><div>The federal Office of Child Care publishes CCDF provider payment rates by state, built from the CCDF plans states submitted for FY 2025-2027. Each state page links to that table and to the state's licensing rule.</div></details><details><summary>Why is the market price from 2024?</summary><div>Child Care Aware of America's survey is the only source of comparable average prices for every state. Prices are annual, so treat them as a level rather than a current quote.</div></details><details><summary>Do the calculators store my numbers?</summary><div>No. They run in your browser and are gone when you close the tab. Nothing is sent to a server, and there is no account.</div></details><details><summary>Can I use this for a center I am buying?</summary><div>Yes, as a first-pass model. Replace every default with the target's own rate letter, wage scale, rent and enrolment before you rely on it.</div></details></div>
+      </div>
+    </section>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="brand" href="./" style="margin-bottom: 10px;">
+        <span class="brand__mark"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect x="6" y="17" width="5" height="9" rx="1.5" fill="currentColor"/><rect x="13.5" y="12" width="5" height="14" rx="1.5" fill="currentColor"/><rect x="21" y="7" width="5" height="19" rx="1.5" fill="currentColor"/></svg></span>
+        <span>ChildcareRateMath</span>
+      </a>
+      <p class="footer-about">Subsidy, ratio and tuition calculators for U.S. child care centers, built on federal CCDF payment rates, state licensing rules, national price data and BLS wages. No accounts, no stored data, no sponsored rankings.</p>
+    </div>
+    <div>
+      <h3>Calculators</h3>
+      <ul><li><a href="./tools/subsidy-vs-tuition/">Subsidy vs private tuition</a></li><li><a href="./tools/ratio-payroll/">Ratio and payroll</a></li><li><a href="./tools/capacity-margin/">Capacity and margin</a></li><li><a href="./tools/tuition-rate-setting/">Tuition rate setting</a></li></ul>
+    </div>
+    <div>
+      <h3>Data</h3>
+      <ul>
+        <li><a href="./states/">Rates by state</a></li>
+        <li><a href="./methodology/">Method and sources</a></li>
+        <li><a href="./guides/">Guides</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Site</h3>
+      <ul>
+        <li><a href="./about/">About</a></li>
+        <li><a href="./contact/">Contact</a></li>
+        <li><a href="./privacy/">Privacy policy</a></li>
+        <li><a href="./terms/">Terms of use</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>&copy; 2026 ChildcareRateMath. Estimates, not advice.</span>
+    <span>Data updated 2026-11-27 · Rates: ACF · Prices: Child Care Aware · Ratios: state rules</span>
+  </div>
+</footer>
+<script type="module" src="./assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Building a per-child cost model for a child care center | ChildcareRateMath</title>
+<meta name="description" content="From licensed places to cost per child-week: staffing at the ratio, payroll burden, occupancy, overhead, and the three mistakes that understate cost.">
+<link rel="canonical" href="https://saemi8007-ux.github.io/childcareratemath/guides/cost-per-child-model/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="google-site-verification" content="rcsc1Dm1hxIxEUH7KFApUZJISnd6S4Vw_Q6hxs1cPDo">
+<meta name="theme-color" content="#fbfaf5">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ChildcareRateMath">
+<meta property="og:title" content="Building a per-child cost model for a child care center | ChildcareRateMath">
+<meta property="og:description" content="From licensed places to cost per child-week: staffing at the ratio, payroll burden, occupancy, overhead, and the three mistakes that understate cost.">
+<meta property="og:url" content="https://saemi8007-ux.github.io/childcareratemath/guides/cost-per-child-model/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Building a per-child cost model for a child care center | ChildcareRateMath">
+<meta name="twitter:description" content="From licensed places to cost per child-week: staffing at the ratio, payroll burden, occupancy, overhead, and the three mistakes that understate cost.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22%23155c5b%22/%3E%3Crect%20x%3D%227%22%20y%3D%2216%22%20width%3D%225%22%20height%3D%229%22%20rx%3D%221.5%22%20fill%3D%22%23fdf3d9%22/%3E%3Crect%20x%3D%2213.5%22%20y%3D%2211%22%20width%3D%225%22%20height%3D%2214%22%20rx%3D%221.5%22%20fill%3D%22%23fdf3d9%22/%3E%3Crect%20x%3D%2220%22%20y%3D%227%22%20width%3D%225%22%20height%3D%2218%22%20rx%3D%221.5%22%20fill%3D%22%23fdf3d9%22/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../assets/css/styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "ChildcareRateMath", "url": "https://saemi8007-ux.github.io/childcareratemath/"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Building a per-child cost model in seven steps", "description": "From licensed places to cost per child-week: staffing at the ratio, payroll burden, occupancy, overhead, and the three mistakes that understate cost.", "datePublished": "2026-11-22", "dateModified": "2026-11-27", "author": {"@type": "Organization", "name": "ChildcareRateMath", "url": "https://saemi8007-ux.github.io/childcareratemath/"}, "publisher": {"@type": "Organization", "name": "ChildcareRateMath", "url": "https://saemi8007-ux.github.io/childcareratemath/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://saemi8007-ux.github.io/childcareratemath/guides/cost-per-child-model/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Should cost per child include rent if I own the building?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, at market rent. Owning the building is a subsidy you are giving the business; if the center cannot pay market rent, it is not viable without your property."}}, {"@type": "Question", "name": "How often should I rebuild the model?", "acceptedAnswer": {"@type": "Answer", "text": "Once a year for the budget, and again whenever a ratio, rate or wage changes. A state rate change of $20 a week on an infant place moves a 12-place room by $12,480 a year."}}, {"@type": "Question", "name": "What is a good cost per child?", "acceptedAnswer": {"@type": "Answer", "text": "There is no universal number — it depends on the ratio and the wage. The useful test is the ratio of cost to price: if cost per child exceeds your tuition, the room loses money at full occupancy and no amount of marketing fixes it."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://saemi8007-ux.github.io/childcareratemath/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://saemi8007-ux.github.io/childcareratemath/guides/"}, {"@type": "ListItem", "position": 3, "name": "Building a per-child cost model in seven steps"}]}</script>
+</head>
+<body class="">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="../../">
+      <span class="brand__mark"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect x="6" y="17" width="5" height="9" rx="1.5" fill="currentColor"/><rect x="13.5" y="12" width="5" height="14" rx="1.5" fill="currentColor"/><rect x="21" y="7" width="5" height="19" rx="1.5" fill="currentColor"/></svg></span>
+      <span>ChildcareRateMath<small>subsidy · ratio · tuition math</small></span>
+    </a>
+    <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" data-nav aria-label="Main">
+      <a href="../../tools/">Calculators</a><a href="../../states/">States</a><a href="../../guides/" aria-current="page">Guides</a><a href="../../methodology/">Method</a><a href="../../about/">About</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap"><nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="../../">Home</a></li><li><a href="../../guides/">Guides</a></li><li aria-current="page">Building a per-child cost model in seven steps</li></ol></nav></div>
+<noscript><div class="wrap"><div class="callout callout--accent"><h3>JavaScript is off in this browser</h3><p>The four calculators need JavaScript to run. The state rate pages, guides and methodology work without it, and every figure in the calculators has a worked example on those pages.</p></div></div></noscript>
+<div class="wrap">
+<div class="page-head">
+      <p class="hero__eyebrow">Guide · 2026-11-22</p>
+      <h1>Building a per-child cost model in seven steps</h1>
+      <p class="page-head__lede">From licensed places to cost per child-week: staffing at the ratio, payroll burden, occupancy, overhead, and the three mistakes that understate cost.</p>
+      <p class="updated">Data updated 2026-11-27</p>
+    </div>
+    <section class="section"><div class="prose">
+
+    <p class="calc-intro">Cost per child is the only number that lets you compare an infant room with a preschool room, a subsidy contract with a private one, and your center with the one down the road. It is also the number most centers never calculate.</p>
+    <h2>Build it in seven steps</h2>
+    <ol class="panel__steps">
+      <li><strong>Places, not children.</strong> Start from licensed places and apply your real average occupancy. A room licensed for 8 running at 85% holds 6.8 children, and every cost below is divided by that number, not by 8.</li>
+      <li><strong>Teachers at the ratio.</strong> Divide enrolled children by the ratio and round up. Two teachers for 6.8 infants at 1:4, not one and a half.</li>
+      <li><strong>Paid hours per teacher.</strong> A shift is 8 hours, plus relief coverage for breaks and call-outs. 8 hours × 5 days × 52 weeks × 1.08 is about 2,246 paid hours a year, not 2,080.</li>
+      <li><strong>Wage plus burden.</strong> Wage × paid hours × (1 + burden). The burden — payroll taxes, workers' compensation, paid time off, any benefits — is where most first drafts are too low.</li>
+      <li><strong>Non-teaching staff.</strong> Director, assistant director, floaters, kitchen. Allocate 12% to 18% of teaching payroll.</li>
+      <li><strong>Room overhead.</strong> Rent or mortgage share, utilities, insurance, licensing, software, marketing. Twelve per cent of revenue is a common allocation; a standalone building is higher.</li>
+      <li><strong>Per-child cost.</strong> Food, supplies, diapers, curriculum, assessment fees. $30 to $60 a week is a normal range for a full-time place.</li>
+    </ol>
+    <div class="formula"><span>Cost per child = (teaching payroll + non-teaching allocation + room overhead + per-child costs) ÷ enrolled children</span></div>
+    <h2>What it looks like nationally</h2>
+    <div class="table-wrap"><table class="data-table"><thead><tr><th scope="col">Room</th><th scope="col">Ratio</th><th scope="col">Teachers</th><th scope="col">Cost per child / year</th><th scope="col">Cost per child / week</th></tr></thead><tbody><tr><th scope="row">Infant</th><td>1:4</td><td>2</td><td>$17,533</td><td>$337.18</td></tr><tr><th scope="row">Toddler</th><td>1:5</td><td>3</td><td>$16,827</td><td>$323.60</td></tr><tr><th scope="row">Preschool</th><td>1:10</td><td>2</td><td>$9,807</td><td>$188.59</td></tr></tbody></table></div><p class="table-note">Room sizes: 8 infants, 12 toddlers, 16 preschoolers at 85% occupancy. Wage $16.82/hour, 20% burden, 8 paid hours a day, 52 weeks, 8% relief, $1,200 a month room overhead, $40 a week per child. National median ratios.</p>
+    <p>Compare those weekly figures with the median market prices — $288.37 for an infant place, $247.75 for a toddler, $230.75 for a preschooler. The infant room costs more than the market charges; the preschool room costs less. That is not a modelling error, it is the structure of the industry: infant care is cross-subsidised by older children, and a center with too many infants and too few preschoolers cannot make the math work no matter how full it is.</p>
+    <div class="callout callout--teal"><h3>A useful stress test</h3><p>Take your cost per child and ask what happens if the wage rises $2 an hour. Payroll is roughly 60% to 70% of cost, and a $2 rise on a $17 wage is 12% of payroll — about 8% of total cost. If your margin is thinner than that, a single wage adjustment wipes it out.</p></div>
+    <h2>Three ways centers get it wrong</h2>
+    <ul class="checklist">
+      <li><strong>Dividing by licensed capacity.</strong> Dividing cost by 100 places when 82 are filled understates cost per child by 22%, and every price built on it is too low.</li>
+      <li><strong>Forgetting the owner.</strong> In a small center the director's salary and the owner's draw are real costs of the place. Leaving them out makes the margin look healthy and the bank account look empty.</li>
+      <li><strong>Treating all children as equal.</strong> A subsidy child with a copay you cannot collect, or a part-time child who attends three days but needs a full-time place, costs more per dollar of revenue than a full-fee child.</li>
+    </ul>
+    <h2>Questions</h2>
+    <div class="faq"><details><summary>Should cost per child include rent if I own the building?</summary><div>Yes, at market rent. Owning the building is a subsidy you are giving the business; if the center cannot pay market rent, it is not viable without your property.</div></details><details><summary>How often should I rebuild the model?</summary><div>Once a year for the budget, and again whenever a ratio, rate or wage changes. A state rate change of $20 a week on an infant place moves a 12-place room by $12,480 a year.</div></details><details><summary>What is a good cost per child?</summary><div>There is no universal number — it depends on the ratio and the wage. The useful test is the ratio of cost to price: if cost per child exceeds your tuition, the room loses money at full occupancy and no amount of marketing fixes it.</div></details></div>
+    <p class="fine">Wage: BLS median hourly wage for childcare workers, May 2025. Ratios: state licensing rules, 2026.</p>
+    </div></section>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="brand" href="../../" style="margin-bottom: 10px;">
+        <span class="brand__mark"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect x="6" y="17" width="5" height="9" rx="1.5" fill="currentColor"/><rect x="13.5" y="12" width="5" height="14" rx="1.5" fill="currentColor"/><rect x="21" y="7" width="5" height="19" rx="1.5" fill="currentColor"/></svg></span>
+        <span>ChildcareRateMath</span>
+      </a>
+      <p class="footer-about">Subsidy, ratio and tuition calculators for U.S. child care centers, built on federal CCDF payment rates, state licensing rules, national price data and BLS wages. No accounts, no stored data, no sponsored rankings.</p>
+    </div>
+    <div>
+      <h3>Calculators</h3>
+      <ul><li><a href="../../tools/subsidy-vs-tuition/">Subsidy vs private tuition</a></li><li><a href="../../tools/ratio-payroll/">Ratio and payroll</a></li><li><a href="../../tools/capacity-margin/">Capacity and margin</a></li><li><a href="../../tools/tuition-rate-setting/">Tuition rate setting</a></li></ul>
+    </div>
+    <div>
+      <h3>Data</h3>
+      <ul>
+        <li><a href="../../states/">Rates by state</a></li>
+        <li><a href="../../methodology/">Method and sources</a></li>
+        <li><a href="../../guides/">Guides</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Site</h3>
+      <ul>
+        <li><a href="../../about/">About</a></li>
+        <li><a href="../../contact/">Contact</a></li>
+        <li><a href="../../privacy/">Privacy policy</a></li>
+        <li><a href="../../terms/">Terms of use</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>&copy; 2026 ChildcareRateMath. Estimates, not advice.</span>
+    <span>Data updated 2026-11-27 · Rates: ACF · Prices: Child Care Aware · Ratios: state rules</span>
+  </div>
+</footer>
+<script type="module" src="../../assets/js/app.js"></script>
+</body>
+</html>
